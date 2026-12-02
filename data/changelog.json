@@ -5916,6 +5916,274 @@
       "sourceUrl": "https://cyt.edu.hk/tc",
       "prNumber": 79,
       "batchId": "weekly-2026-11-25"
+    },
+    {
+      "id": "cl-20261202-001",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-4851",
+      "eventType": "資訊日",
+      "title": "救世軍卜維廉中學 升中資訊日暨體驗活動（2027/28）",
+      "summary": "新增 12/12",
+      "schools": [
+        "救世軍卜維廉中學"
+      ],
+      "schoolIds": [
+        "170585000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5354",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-002",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-4852",
+      "eventType": "面試",
+      "title": "聖公會聖本德中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "聖公會聖本德中學"
+      ],
+      "schoolIds": [
+        "513997000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.skhsbs.edu.hk/%e4%b8%ad%e4%b8%80%e8%87%aa%e8%a1%8c%e5%88%86%e9%85%8d%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-003",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-4853",
+      "eventType": "面試",
+      "title": "佛教大雄中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "佛教大雄中學"
+      ],
+      "schoolIds": [
+        "170372000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bthc.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&styleId=1&newsType=generalAnouncement#news1216",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-004",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-5001",
+      "eventType": "面試",
+      "title": "香港九龍塘基督教中華宣道會陳瑞芝紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 15/3–16/3",
+      "schools": [
+        "香港九龍塘基督教中華宣道會陳瑞芝紀念中學"
+      ],
+      "schoolIds": [
+        "190160000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.scc.edu.hk/202728-f1-admission-information",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-005",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-5002",
+      "eventType": "面試",
+      "title": "迦密愛禮信中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "迦密愛禮信中學"
+      ],
+      "schoolIds": [
+        "190357000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://sites.google.com/ge.calfss.edu.hk/s1-admission/home",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-006",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-5151",
+      "eventType": "面試",
+      "title": "順德聯誼總會鄭裕彤中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "順德聯誼總會鄭裕彤中學"
+      ],
+      "schoolIds": [
+        "522090000133"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://cyt.edu.hk/tc/latest_new/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D-2026-27%E5%B9%B4%E5%BA%A6%E5%85%A5%E8%AE%80%E4%B8%AD%E4%B8%80",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-007",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-5152",
+      "eventType": "面試",
+      "title": "香海正覺蓮社佛教馬錦燦紀念英文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "香海正覺蓮社佛教馬錦燦紀念英文中學"
+      ],
+      "schoolIds": [
+        "190845000133"
+      ],
+      "districts": [
+        "北區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bmkc.edu.hk/2027-2028%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D/",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-008",
+      "loggedAt": "2026-12-02",
+      "changeKind": "added",
+      "eventId": "ev-5451",
+      "eventType": "開放日",
+      "title": "新會商會陳白沙紀念中學 開放日2026（升中講座）",
+      "summary": "新增 6/12",
+      "schools": [
+        "新會商會陳白沙紀念中學"
+      ],
+      "schoolIds": [
+        "170615000133"
+      ],
+      "districts": [
+        "南區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5350",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-009",
+      "loggedAt": "2026-12-02",
+      "changeKind": "updated",
+      "eventId": "ev-94",
+      "eventType": "報名／申請",
+      "title": "聖公會聖本德中學 中一自行分配學位申請（2027/28）",
+      "summary": "更新 關鍵日、關鍵日種類、重點、備註",
+      "detail": "官網已公布申請表及申請須知，確認自行分配申請窗 2027-01-04 至 01-18，並訂明由 2026-11-20 起可索取／下載表格；原 keyPoints「詳情料2026年11月下旬官網公布」及 keyDateStart 2026-11-25 已過時。\n關鍵日：2026-11-25 → 2026-11-20\n關鍵日種類：空 → ticket-open\n重點：詳情料2026年11月下旬官網公布 → 親臨索取申請表 2026-11-20 至 2027-01-18（每日 08:00–18:00），亦可官網下載；遞交申請 2027-01-04 至 01-18。\n備註已更新",
+      "schools": [
+        "聖公會聖本德中學"
+      ],
+      "schoolIds": [
+        "513997000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.skhsbs.edu.hk/%e4%b8%ad%e4%b8%80%e8%87%aa%e8%a1%8c%e5%88%86%e9%85%8d%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-010",
+      "loggedAt": "2026-12-02",
+      "changeKind": "updated",
+      "eventId": "ev-212",
+      "eventType": "報名／申請",
+      "title": "中華基督教會方潤華中學 中一自行分配學位申請（2027/28）",
+      "summary": "更新 備註",
+      "detail": "官網申請頁更新星期六辦公時間為 9:00–13:00。\n備註已更新",
+      "schools": [
+        "中華基督教會方潤華中學"
+      ],
+      "schoolIds": [
+        "545228000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.fywss.edu.hk/news-feed/2027-28%e5%ad%b8%e5%b9%b4%e3%80%8c%e4%b8%ad%e4%b8%80%e8%87%aa%e8%a1%8c%e5%88%86%e9%85%8d%e5%ad%b8%e4%bd%8d%e3%80%8d/",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-011",
+      "loggedAt": "2026-12-02",
+      "changeKind": "updated",
+      "eventId": "ev-467",
+      "eventType": "資訊日",
+      "title": "迦密愛禮信中學 資訊日",
+      "summary": "更新 備註",
+      "detail": "官網資訊日專頁確認 12-05 舉行並提供報名連結；時段仍按 CHSC。\n備註已更新",
+      "schools": [
+        "迦密愛禮信中學"
+      ],
+      "schoolIds": [
+        "190357000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5169",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
+    },
+    {
+      "id": "cl-20261202-012",
+      "loggedAt": "2026-12-02",
+      "changeKind": "updated",
+      "eventId": "ev-700",
+      "eventType": "資訊日",
+      "title": "東華三院甲寅年總理中學 甲寅資訊日——升中選校知多少講座暨中學課堂體驗",
+      "summary": "更新 日期、結束、日時、重點、備註、來源",
+      "detail": "官網已公布 12-12 兩場具體時間；來源改為該校官網活動通知 PDF。\n開始：2026-12-12 → 2026-12-12T00:45:00.000Z\n結束：空 → 2026-12-12T05:00:00.000Z\n含時刻：false → true\n重點：網上登記截止 2026-11-08；成功報名者約 2026-11-16 或以前於校網公佈 → 兩場：第一場報到 08:45、講座 09:00–10:00、校園體驗 10:00–11:00；第二場報到 10:45、講座 11:00–12:00、校園體驗 12:00–13:00。網上登記已截止（2026-11-08）；成功報名名單已於校網公布。\n來源連結已更新\n備註已更新",
+      "schools": [
+        "東華三院甲寅年總理中學"
+      ],
+      "schoolIds": [
+        "190373000133"
+      ],
+      "districts": [
+        "北區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.twghkyds.edu.hk/download/Resource/BGImage/%E7%94%B2%E5%AF%85%E8%B3%87%E8%A8%8A%E6%97%A5%EF%BC%9A%E5%8D%87%E4%B8%AD%E8%AC%9B%E5%BA%A7%E5%8F%8A%E8%AA%B2%E5%A0%82%E9%AB%94%E9%A9%972026-2027%E9%80%9A%E7%9F%A5.pdf",
+      "prNumber": 80,
+      "batchId": "weekly-2026-12-02"
     }
   ]
 }
