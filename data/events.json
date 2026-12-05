@@ -1,7 +1,7 @@
 {
   "title": "升中項目清單",
   "timezone": "Asia/Hong_Kong",
-  "syncedAt": "2026-12-02T02:55:44Z",
+  "syncedAt": "2026-12-05T03:48:31Z",
   "source": {
     "notionDatabaseId": "5b4d2cb03f38489484117b425a383f1e",
     "notionDatabaseUrl": "https://app.notion.com/p/5b4d2cb03f38489484117b425a383f1e",
@@ -249,20 +249,21 @@
     {
       "id": "ev-13",
       "notionPageId": "3e91b69134c1810ebc9de1ce1d194c30",
-      "title": "沙田崇真中學 小六升中講座",
+      "title": "沙田崇真中學 小六升中講座暨同樂日",
       "type": "資訊日",
       "status": "官方確認",
       "schools": [
         "沙田崇真中學"
       ],
-      "dateStart": "2027-01-01",
-      "dateEnd": null,
-      "isDateTime": false,
-      "keyDateStart": null,
+      "dateStart": "2027-01-01T05:00:00.000Z",
+      "dateEnd": "2027-01-01T09:15:00.000Z",
+      "isDateTime": true,
+      "keyDateStart": "2026-12-14",
       "keyDateIsDateTime": false,
-      "keyPoints": "",
-      "notes": "官網校曆頁嵌入喺2026-2027校曆（Google Drive）：2027-01-01「小六升中講座 Talk for Prospective S1 Students」；時間官網未公布。",
-      "sourceUrl": "https://sttss.edu.hk/hk/school/school-calendar"
+      "keyDateKind": "deadline",
+      "keyPoints": "2027-01-01（五）13:00–17:15。申請入學講座兩場（內容相同）：13:15–14:30（13:00 入座）、16:00–17:15（15:45 入座）；滿座可到一樓小禮堂、二樓課室或校園內觀看直播。中英模擬面試兩場：13:15–14:15、16:15–17:15；報名 2026-11-30 至 12-14，名額有限，須先報名。本學年只招待小五及小六學生及家人，進場須出示學生身分證明（如學生手冊）。",
+      "notes": "官網校曆頁嵌入喺2026-2027校曆（Google Drive）：2027-01-01「小六升中講座 Talk for Prospective S1 Students」；時間官網未公布。 【更新 2026-12-05】官網中一入學申請頁已掛「小六升中講座暨同樂日」海報（Open_Day.pdf），時間及活動詳情已公布；不再是「時間官網未公布」。原來源校曆頁仍列 2027-01-01「小六升中講座 Talk for Prospective S1 Students」。海報另有藝術表演 14:45–15:45，以及學校成就展、體育同樂、攤位遊戲、校舍參觀及學科活動、無人機體驗、手機程式體驗及 3D 立體打印示範。地址：大圍美田路一號（名城屋苑平台）。",
+      "sourceUrl": "https://sttss.edu.hk/Doc/2627/Open_Day.pdf"
     },
     {
       "id": "ev-14",
@@ -12597,6 +12598,75 @@
       "keyPoints": "2026-12-06（日）09:30–16:00；地點：香港黃竹坑深灣道一號。升中講座／學校特色簡介 10:45–12:00（須報名 https://forms.gle/MmYhnGioGkm98vb48）；校園導賞全日開放。附件另列部分工作坊 09:00 起。",
       "notes": "來源：CHSC 學校自行登記開放日（開放日2026；CHSC id=5350）及該頁學校海報／節目附件。官網今次為 WAF／「One moment, please...」攔截頁，未能讀取正文，故以 CHSC 為準。live 原先無此校條目。請 CHSC light 批次刪除 ev-4604，避免重複（該條 title 誤用地址）。",
       "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5350"
+    },
+    {
+      "id": "ev-5601",
+      "title": "沙田崇真中學 中一自行分配學位申請（2027/28）",
+      "type": "報名／申請",
+      "status": "官方確認",
+      "schools": [
+        "沙田崇真中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-01-04",
+      "dateEnd": "2027-01-18",
+      "keyDateStart": "2027-01-18",
+      "keyDateIsDateTime": false,
+      "keyDateKind": "deadline",
+      "keyPoints": "自行分配學額 50；申請期 2027-01-04 至 01-18；可經教育局中一派位電子平台，另有網上申請表。",
+      "notes": "來源：官網「中一入學申請」頁（錄取2027/28學年中一新生資訊，每年十一月中更新）。網上申請表 https://forms.gle/EUvv3WUUpTQsfQS66 ；中一派位電子平台 https://esspa.edb.gov.hk/login?lang=tc ；申請備忘 https://drive.google.com/file/d/1hCbBbmxD4GC25IPBoalA_Ic_Fv47cAMX/view?usp=sharing 。面試見 ev-5603／ev-5604；體育技能測試見 ev-5602。正取通知 2027-03-31（三）以信函及當日電話聯絡家長（教育局共通日，唔另開 id）。統一派位學額 105；派位結果 2027-07-06 為教育局共通日，唔另開 id。官網另列新生註冊 07-08 至 07-09、入學前香港學科測驗及家長講座 07-13、迎新日 08-21，今次唔另開 id。",
+      "sourceUrl": "https://sttss.edu.hk/hk/school/s1admission"
+    },
+    {
+      "id": "ev-5602",
+      "title": "沙田崇真中學 中一自行分配學位體育技能測試",
+      "type": "其他",
+      "status": "官方確認",
+      "schools": [
+        "沙田崇真中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-02-27",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2027-02-27（六）上午；邀請部份申請人參與。",
+      "notes": "來源：2026-12-05（六）學校升中資訊會簡報（家長現場照片）。簡報將「體育技能測試及第二輪面試」列為邀請部份申請人參與；體育技能測試在第一輪面試之前。官網中一入學申請頁未列此日期。第二輪面試見 ev-5604。",
+      "sourceUrl": "https://sttss.edu.hk/hk/school/s1admission"
+    },
+    {
+      "id": "ev-5603",
+      "title": "沙田崇真中學 中一自行分配學位第一輪面試",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "沙田崇真中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-13",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2027-03-13（六）；個人形式，所有申請人。英語：朗讀篇章、回答問題及看圖說故事；廣東話：回答問題，評估思考及溝通能力（簡報標示評數理、不評時事）。",
+      "notes": "日期同「每個申請人均獲安排面試」見官網中一入學申請頁。面試形式同評估範圍來自 2026-12-05（六）學校升中資訊會簡報（家長現場照片）。",
+      "sourceUrl": "https://sttss.edu.hk/hk/school/s1admission"
+    },
+    {
+      "id": "ev-5604",
+      "title": "沙田崇真中學 中一自行分配學位第二輪面試",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "沙田崇真中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-20",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2027-03-20（六）上午；小組形式，約 200 人；邀請部份申請人參與。",
+      "notes": "官網中一入學申請頁只寫「部份申請人會獲安排第二輪面試」，未列日期同形式。日期、上午時段、小組形式及約 200 人來自 2026-12-05（六）學校升中資訊會簡報（家長現場照片）。",
+      "sourceUrl": "https://sttss.edu.hk/hk/school/s1admission"
     }
   ]
 }
