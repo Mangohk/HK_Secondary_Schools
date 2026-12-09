@@ -1,7 +1,7 @@
 {
   "title": "升中項目清單",
   "timezone": "Asia/Hong_Kong",
-  "syncedAt": "2026-12-05T03:48:31Z",
+  "syncedAt": "2026-12-09T02:43:42Z",
   "source": {
     "notionDatabaseId": "5b4d2cb03f38489484117b425a383f1e",
     "notionDatabaseUrl": "https://app.notion.com/p/5b4d2cb03f38489484117b425a383f1e",
@@ -2457,8 +2457,8 @@
       "dateEnd": "2026-12-12T08:30:00.000Z",
       "keyDateStart": null,
       "keyDateIsDateTime": false,
-      "keyPoints": "",
-      "notes": "資助；CHSC 學校自行登記開放日；地點：大角咀詩歌舞街66號。校官網 Admission 頁目前主要為2026/27插班／轉校申請（截至掃描日未見獨立升中資訊日專頁）。CHSC id=5190。",
+      "keyPoints": "2026-12-12（六）12:30–16:30。官網首頁彈窗另列「2027-2028年度中一入學資訊講座」同日 14:30–15:30，地點本校二樓禮堂；報名 https://forms.gle/8woY7zJnZPb47B2G7 。",
+      "notes": "資助；CHSC 學校自行登記開放日；地點：大角咀詩歌舞街66號。校官網 Admission 頁目前主要為2026/27插班／轉校申請（截至掃描日未見獨立升中資訊日專頁）。CHSC id=5190。 【更新 2026-12-09】官網首頁彈窗公布「2027-2028年度中一入學資訊講座」2026-12-12（六）下午2時30分至3時30分，地點本校二樓禮堂，報名 https://forms.gle/8woY7zJnZPb47B2G7 。開放日時段仍按 CHSC id=5190（12:30–16:30）。講座屬同日開放日內容，不另開 id。",
       "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5190"
     },
     {
@@ -9472,12 +9472,12 @@
         "聖公會梁季彜中學"
       ],
       "isDateTime": false,
-      "dateStart": "2026-12-12",
+      "dateStart": "2026-12-19",
       "dateEnd": null,
       "keyDateStart": null,
       "keyDateIsDateTime": false,
       "keyPoints": "校曆標註「資訊日」；精確時段／報名方式官網未列。",
-      "notes": "來源：學校官網首頁校曆 JSON（date=2026-12-12）。live 無此校條目。",
+      "notes": "來源：學校官網首頁校曆 JSON。 【更新 2026-12-09】官網首頁校曆 JSON 2026-2027 學年列 2026-12-19「資訊日」。原紀錄 dateStart 2026-12-12 與校曆不符；上週保存的校曆亦已是 2026-12-19。keyDateKind 維持 null。",
       "sourceUrl": "https://www.skhlkyss.edu.hk/"
     },
     {
@@ -12667,6 +12667,382 @@
       "keyPoints": "2027-03-20（六）上午；小組形式，約 200 人；邀請部份申請人參與。",
       "notes": "官網中一入學申請頁只寫「部份申請人會獲安排第二輪面試」，未列日期同形式。日期、上午時段、小組形式及約 200 人來自 2026-12-05（六）學校升中資訊會簡報（家長現場照片）。",
       "sourceUrl": "https://sttss.edu.hk/hk/school/s1admission"
+    },
+    {
+      "id": "ev-5751",
+      "title": "中華基督教會基道中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "中華基督教會基道中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-14",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "面試日期 2027-03-14（日）。本校將於三月上旬以學校網頁公布及郵遞方式通知所有申請學生面試日期、時間。",
+      "notes": "來源：官網入學頁 https://www.ccckeito.edu.hk/admission/。申請窗 2027-01-04 至 01-18、正取通知 03-31、派位結果 07-06 為教育局共通日，唔另開 id。既有 ev-1707 為 2026-12-06 升中面試技巧講座，無變。",
+      "sourceUrl": "https://www.ccckeito.edu.hk/admission/"
+    },
+    {
+      "id": "ev-5752",
+      "title": "九龍真光中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "九龍真光中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-13",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "面試日期 2027-03-13（六）；所有申請人均獲邀面試。邀請信於 2027-03-06 或之前以電郵發出。",
+      "notes": "來源：官網 admission forms／申請日程 https://www.ktls.edu.hk/docs/admission-forms/。申請窗及正取 03-31 為教育局共通日，唔另開 id。既有 ev-1200 資訊日 2026-12-13 無變。",
+      "sourceUrl": "https://www.ktls.edu.hk/docs/admission-forms/"
+    },
+    {
+      "id": "ev-5753",
+      "title": "何明華會督銀禧中學 中一自行分配學位第一次面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "何明華會督銀禧中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "所有合資格申請人獲邀出席第一次面試 2027-03-06（六）；個人面試，粵語及英語。詳情見邀請信。",
+      "notes": "來源：官網 SSDP Admissions https://www.bhjs.edu.hk/en/site/view?name=SSDP+Admissions 。第二次面試另開 ev-5754。申請窗及正取 03-31 為教育局共通日，唔另開 id。既有 ev-781 開放日 2026-12-05 無變。",
+      "sourceUrl": "https://www.bhjs.edu.hk/en/site/view?name=SSDP+Admissions"
+    },
+    {
+      "id": "ev-5754",
+      "title": "何明華會督銀禧中學 中一自行分配學位第二次面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "何明華會督銀禧中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-15",
+      "dateEnd": "2027-03-18",
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "入圍申請人獲邀出席第二次面試，安排於 2027-03-15 至 03-18。詳情見邀請信。",
+      "notes": "來源：官網 SSDP Admissions https://www.bhjs.edu.hk/en/site/view?name=SSDP+Admissions 。第一次面試見 ev-5753。",
+      "sourceUrl": "https://www.bhjs.edu.hk/en/site/view?name=SSDP+Admissions"
+    },
+    {
+      "id": "ev-5755",
+      "title": "浸信會呂明才中學 中一自行分配學位第一輪面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "浸信會呂明才中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-02-20",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "第一輪面試 2027-02-20（六）。面試安排於 2027-02-03 或之前以電郵通知。",
+      "notes": "來源：官網 S1 Admission 頁 https://www.blmcss.edu.hk/main/en/site/view?name=S1+Admission+2026%2F27 。第二輪面試另開 ev-5756。申請遞交 2027-01-04 至 01-18 為教育局共通日，唔另開 id。既有 ev-04 呂中資訊日 2026-11-14 無變。",
+      "sourceUrl": "https://www.blmcss.edu.hk/main/en/site/view?name=S1+Admission+2026%2F27"
+    },
+    {
+      "id": "ev-5756",
+      "title": "浸信會呂明才中學 中一自行分配學位第二輪面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "浸信會呂明才中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-13",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "第二輪面試 2027-03-13（六）。第一輪結果及第二輪安排於 2027-03-03 或之前以電郵通知。",
+      "notes": "來源：官網 S1 Admission 頁 https://www.blmcss.edu.hk/main/en/site/view?name=S1+Admission+2026%2F27 。第一輪見 ev-5755。",
+      "sourceUrl": "https://www.blmcss.edu.hk/main/en/site/view?name=S1+Admission+2026%2F27"
+    },
+    {
+      "id": "ev-5757",
+      "title": "瑪利諾修院學校(中學部) 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "瑪利諾修院學校(中學部)"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "Interview Day of DP Application 2027-03-06。獲選申請人獲邀面試；個人理由不獲改期。",
+      "notes": "來源：官網 Form One Admission 日程 https://www.mcs.edu.hk/form-one-admission 。申請表派發 2026-11-23 至 2027-01-18；遞交 2027-01-04 至 01-18、正取 03-31、派位 07-06、註冊 07-08/09 為教育局共通或既有申請條，唔另開共通日 id。既有 ev-51 中一入學申請無變。",
+      "sourceUrl": "https://www.mcs.edu.hk/form-one-admission"
+    },
+    {
+      "id": "ev-5758",
+      "title": "香港培道中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "香港培道中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "所有申請人於 2027-03-06（六）上午面試；個人面試，粵語及英語。兩部分：中英文能力、情境討論。精確鐘點未列。",
+      "notes": "來源：官網 S1 Admission Guideline https://www.pooito.edu.hk/en/s1-admission-guideline 。既有 ev-444 中一入學簡介會 2026-12-05 無變。申請窗等教育局共通日不另開 id。",
+      "sourceUrl": "https://www.pooito.edu.hk/en/s1-admission-guideline"
+    },
+    {
+      "id": "ev-5759",
+      "title": "潮州會館中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "潮州會館中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-02-27",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "面試日期為 2月27日（星期六），屬「2027-2028年度中一自行分配學位申請須知」，即 2027-02-27。所有申請學生均會獲邀面試。學校於 2 月以郵遞或電郵通知安排。",
+      "notes": "來源：官網入學申請頁 https://ccass.edu.hk/admissions/ 。同一頁較前另有「可於申請當天安排即場面試」，屬另一段申請說明，不以該句取代 2月27日。既有 ev-783 資訊日 2026-11-28、ev-2704 申請 2027-01-04 至 01-18 無變。",
+      "sourceUrl": "https://ccass.edu.hk/admissions/"
+    },
+    {
+      "id": "ev-5851",
+      "title": "世界龍岡學校劉皇發中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "世界龍岡學校劉皇發中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "面試 2027-03-06（六）；個人或小組形式。",
+      "notes": "來源：官網 Admission https://www.lwfss.edu.hk/en/Admission 。申請窗 2027-01-04 至 01-18、正取 03-31 為教育局共通日，唔另開 id。同日開放日／資訊講座見 ev-142 更新。",
+      "sourceUrl": "https://www.lwfss.edu.hk/en/Admission"
+    },
+    {
+      "id": "ev-5852",
+      "title": "長沙灣天主教英文中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "長沙灣天主教英文中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "Interview Day 2027-03-06（六）；所有申請人獲邀面試。面試安排於 2027-02-06 或之前以郵寄公布。",
+      "notes": "來源：官網 Admissions https://cswcss.edu.hk/admissions/ 。申請窗及正取 03-31 為教育局共通日，唔另開 id。既有 ev-109 學校資訊日 2026-11-21 無變。",
+      "sourceUrl": "https://cswcss.edu.hk/admissions/"
+    },
+    {
+      "id": "ev-5853",
+      "title": "天主教伍華中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "天主教伍華中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "官網首頁校曆 2027-03-06 標「中一自行分配學位面試」。精確時段未列。",
+      "notes": "來源：官網首頁校曆 JSON https://www.ngwahsec.edu.hk/ 。既有 ev-853 升中資訊日 2026-11-27 至 11-28 無變。",
+      "sourceUrl": "https://www.ngwahsec.edu.hk/"
+    },
+    {
+      "id": "ev-5854",
+      "title": "聖公會梁季彜中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "聖公會梁季彜中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "官網首頁校曆 2027-03-06 標「中一自行分配學位面試」；2027-03-13 標「中一自行分配學位面試(後備日)」。精確時段未列。",
+      "notes": "來源：官網首頁校曆 JSON https://www.skhlkyss.edu.hk/ 。後備日不另開 id。資訊日日期更正見 ev-855。",
+      "sourceUrl": "https://www.skhlkyss.edu.hk/"
+    },
+    {
+      "id": "ev-6001",
+      "title": "元朗公立中學校友會鄧兆棠中學 中一入學資訊日2026",
+      "type": "資訊日",
+      "status": "官方確認",
+      "schools": [
+        "元朗公立中學校友會鄧兆棠中學"
+      ],
+      "isDateTime": true,
+      "dateStart": "2026-12-12T04:30:00.000Z",
+      "dateEnd": "2026-12-12T08:30:00.000Z",
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2026-12-12（六）12:30–16:30。學科體驗活動 12:30–16:30；入學資訊講座 14:00–15:30。地點：天水圍屏廈路第三區。",
+      "notes": "來源：CHSC 學校自行登記開放日（鄧兆棠中學「中一入學資訊日2026」；CHSC id=5356）及該頁學校海報。海報寫查詢／留座請於12月2日前到本校網頁填寫；該留座日已過（掃描日 2026-12-09），不設 keyDateKind。校官網首頁／入學頁未見此場文字。本條寫入新界西區檔，CHSC 輕掃不重複開 id。",
+      "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=5356"
+    },
+    {
+      "id": "ev-6002",
+      "title": "元朗商會中學 中一自行分配學位第一次面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "元朗商會中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-02-20",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "第一次面試 2027-02-20（六）；所有申請人均獲面試。小組討論及個人面試，英語及粵語。面試時間於 2027 年 1 月下旬以郵寄及電郵通知。",
+      "notes": "來源：官網 S1 Admission https://www.ylmass.edu.hk/web/en/s1-admission 。第二次面試另開 ev-6003。live 原先無此校條目。",
+      "sourceUrl": "https://www.ylmass.edu.hk/web/en/s1-admission"
+    },
+    {
+      "id": "ev-6003",
+      "title": "元朗商會中學 中一自行分配學位第二次面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "元朗商會中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-13",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "第二次面試 2027-03-13（六）；入圍者於 2027-03-03 或之前以電話及電郵通知。個人面試，英語及粵語。家長請陪同。",
+      "notes": "來源：官網 S1 Admission https://www.ylmass.edu.hk/web/en/s1-admission 。第一次面試見 ev-6002。",
+      "sourceUrl": "https://www.ylmass.edu.hk/web/en/s1-admission"
+    },
+    {
+      "id": "ev-6004",
+      "title": "基督教香港信義會宏信書院 2027-2028 Year 7 入學簡介會",
+      "type": "入學講座",
+      "status": "官方確認",
+      "schools": [
+        "基督教香港信義會宏信書院"
+      ],
+      "isDateTime": true,
+      "dateStart": "2027-01-09T01:00:00.000Z",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2027-01-09（六）09:00 開始。報名 https://www.luac.edu.hk/y7-admissions-seminar/ 。結束時間未列。",
+      "notes": "來源：官網 Admissions https://www.luac.edu.hk/admissions/ 。重要日期表另列 2026-11-21（六）Year 7 入學簡介會，已過，不開新 id。既有 ev-238 為 2026-10-24 簡介會，無變。直資 Year 7 等同中一。",
+      "sourceUrl": "https://www.luac.edu.hk/admissions/"
+    },
+    {
+      "id": "ev-6005",
+      "title": "基督教香港信義會宏信書院 Year 7 第二輪網上申請（2027/28）",
+      "type": "報名／申請",
+      "status": "官方確認",
+      "schools": [
+        "基督教香港信義會宏信書院"
+      ],
+      "isDateTime": false,
+      "dateStart": "2026-11-23",
+      "dateEnd": "2027-02-19",
+      "keyDateStart": "2027-02-19",
+      "keyDateIsDateTime": false,
+      "keyDateKind": "deadline",
+      "keyPoints": "第二輪網上申請 2026-11-23（一）至 2027-02-19（五）下午4時。",
+      "notes": "來源：官網 Admissions 重要日期 https://www.luac.edu.hk/admissions/ 。既有 ev-237 為第一輪申請，截止 2026-11-13，無變。第二輪為另一申請窗，另開 id。",
+      "sourceUrl": "https://www.luac.edu.hk/admissions/"
+    },
+    {
+      "id": "ev-6151",
+      "title": "寶覺中學 95周年校慶開放日暨升中資訊日",
+      "type": "開放日",
+      "status": "官方確認",
+      "schools": [
+        "寶覺中學"
+      ],
+      "isDateTime": true,
+      "dateStart": "2026-12-19T02:00:00.000Z",
+      "dateEnd": "2026-12-19T09:00:00.000Z",
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2026-12-19（六）10:00–17:00；地點：將軍澳調景嶺彩明街 9 號。升學講座（需預先網上報名）：學校簡介及升學面試技巧講座 10:30–12:00；新來港學童升學適應講座 14:15–15:00（普通話）。網上登記 https://docs.google.com/forms/d/e/1FAIpQLSfBOyzqRCYbiRg4KHKGzfMp-jBmEuiXLRZL84cvQq12LhRyQg/viewform 。",
+      "notes": "來源：官網最新消息 2026-11-18 https://www.pokok.edu.hk/tc/latest_new/95th-anniversary-open-day-information-day 。未見報名截止日，keyDateKind 留空。live 原先無此校條目。上輪 unchangedNotes 寫官網未見明確新日程，本輪核實有此公告。",
+      "sourceUrl": "https://www.pokok.edu.hk/tc/latest_new/95th-anniversary-open-day-information-day"
+    },
+    {
+      "id": "ev-6152",
+      "title": "東華三院李嘉誠中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "東華三院李嘉誠中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-13",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "面試 2027-03-13（六）；操行及學業表現良好者獲邀。面試名單及時間表於 2027-03-03 在校網公布，不另發通知。小組討論，英語。",
+      "notes": "來源：官網 S.1 Discretionary Places Allocation https://www.twghlkss.edu.hk/en/admission/s-1-discretionary-places-allocation/ 。申請窗、正取 03-31、派位 07-06 為教育局共通日，唔另開 id。既有 ev-260 開放日 2026-12-12 無變。",
+      "sourceUrl": "https://www.twghlkss.edu.hk/en/admission/s-1-discretionary-places-allocation/"
+    },
+    {
+      "id": "ev-6153",
+      "title": "明愛粉嶺陳震夏中學 校園深度遊工作坊（升中）",
+      "type": "資訊日",
+      "status": "官方確認",
+      "schools": [
+        "明愛粉嶺陳震夏中學"
+      ],
+      "isDateTime": true,
+      "dateStart": "2026-12-18T08:00:00.000Z",
+      "dateEnd": "2026-12-19T07:00:00.000Z",
+      "keyDateStart": "2026-12-18",
+      "keyDateIsDateTime": false,
+      "keyDateKind": "deadline",
+      "keyPoints": "三個時段任選其一：2026-12-18（五）16:00–17:00；2026-12-19（六）11:00–12:00；2026-12-19（六）14:00–15:00。對象小五／小六家長及同學。內容包括辦學理念、教學語言、學生成就、中一自行分配學位申請安排。報名截止 2026-12-18（五）。報名 https://forms.cloud.microsoft/r/vmQH04fQvc 。",
+      "notes": "來源：官網首頁【升中活動邀請】PDF https://www.cfs.edu.hk/attachment/upload/files/2627CFS_%E5%8D%87%E4%B8%AD%E6%B4%BB%E5%8B%95%E9%82%80%E8%AB%8B.pdf 。既有 ev-3151 為較早「升中資訊日公眾報名」，截止 2026-12-02，報名表不同（forms…/t5MDCt8F2M），未公布活動當日；本工作坊為另一場，另開 id。dateStart／dateEnd 涵蓋首個時段開始至最後時段結束。",
+      "sourceUrl": "https://www.cfs.edu.hk/attachment/upload/files/2627CFS_%E5%8D%87%E4%B8%AD%E6%B4%BB%E5%8B%95%E9%82%80%E8%AB%8B.pdf"
+    },
+    {
+      "id": "ev-6301",
+      "title": "何東中學 中一自行分配學位面試（2027/28）",
+      "type": "面試",
+      "status": "官方確認",
+      "schools": [
+        "何東中學"
+      ],
+      "isDateTime": false,
+      "dateStart": "2027-03-06",
+      "dateEnd": null,
+      "keyDateStart": null,
+      "keyDateIsDateTime": false,
+      "keyPoints": "2027-03-06（六）中一自行分配學位面試（所有申請者）。自行分配學額上限 30。",
+      "notes": "來源：官網中一自行分配學位申請頁 https://hotungss.edu.hk/enrollment-news/%e4%b8%ad%e4%b8%80%e8%87%aa%e8%a1%8c%e5%88%86%e9%85%8d%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/ 及收生準則 PDF（標題寫 2025/2027 年度，內文註明適用於 2027 年 9 月升讀中一）。申請窗 2027-01-04 至 01-18、正取 03-31 為教育局共通日，唔另開 id。live 原先無此校條目。",
+      "sourceUrl": "https://hotungss.edu.hk/enrollment-news/%e4%b8%ad%e4%b8%80%e8%87%aa%e8%a1%8c%e5%88%86%e9%85%8d%e5%ad%b8%e4%bd%8d%e7%94%b3%e8%ab%8b/"
     }
   ]
 }
