@@ -1,91 +1,92 @@
 {
-  "updatedAt": "2026-12-02T02:55:44Z",
+  "updatedAt": "2026-12-09T02:43:42Z",
   "districts": {
     "沙田": {
-      "lastScannedAt": "2026-12-02T02:45:42Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "4校失敗（基督教國際學校／樂道中學／香港中國婦女會馮堯敬紀念中學／天主教郭得勝中學）"
+      "lastError": "3校失敗（基督教國際學校／樂道中學／香港中國婦女會馮堯敬紀念中學）"
     },
     "九龍城": {
-      "lastScannedAt": "2026-12-02T02:45:42Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
       "lastError": "2校失敗（斯彼德書院／泰來書院）"
     },
     "觀塘": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "3校失敗（慕光英文書院／新生命教育協會呂／聖公會基孝中學）"
+      "lastError": "5校失敗（慕光英文書院／新生命教育協會呂郭碧鳳中學／聖公會基孝中學／梁式芝書院／瑪利諾中學）"
     },
     "黃大仙": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "1校失敗（中華基督教會扶輪）"
+      "lastError": "1校失敗（中華基督教會扶輪中學）"
     },
     "深水埗": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "4校失敗（中黃書院／瑪利諾神父教會學／英華書院／九龍工業學校）"
+      "lastError": "4校失敗（中黃書院／瑪利諾神父教會學校／英華書院／路德會協同中學）"
     },
     "油尖旺": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "4校失敗（STAMFORD／天主教新民書院／香港力邁學校／香港管理專業協會）"
+      "lastError": "3校失敗（STAMFORD AMERICAN SCHOOL HONG KONG (WEST KOWLOON)／天主教新民書院／香港力邁學校）"
     },
     "元朗": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "4校失敗（安基司學校／東華三院盧幹庭紀／趙聿修紀念中學／香港中文大學校友）"
+      "lastError": "4校失敗（安基司學校／東華三院盧幹庭紀念中學／博愛醫院鄧佩瓊紀念中學／明愛元朗陳震夏中學）"
     },
     "屯門": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "1校失敗（裘錦秋中學﹝屯門）"
+      "lastError": "3校失敗（裘錦秋中學﹝屯門﹞／佛教沈香林紀念中學／東華三院鄺錫坤伉儷中學）"
     },
     "東區": {
-      "lastScannedAt": "2026-12-02T02:45:42Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
       "lastError": "6校失敗（伊斯蘭脫維善紀念中學／嶺南衡怡紀念中學／張振興伉儷書院／港島民生書院／聖馬可中學／茵維特學校(香港)）"
     },
     "葵青": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "2校失敗（樂善堂梁植偉紀念／獅子會蔣翠琼中學）"
+      "lastError": "4校失敗（樂善堂梁植偉紀念中學／獅子會蔣翠琼中學／中華基督教會燕京書院／聖公會林護紀念中學）"
     },
     "西貢": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "4校失敗（播道書院／萬鈞匯知中學／保良局甲子何玉清／香海正覺蓮社佛教）"
+      "lastError": "4校失敗（播道書院／萬鈞匯知中學／仁濟醫院王華湘中學／天主教鳴遠中學）"
     },
     "大埔": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "3校失敗（南亞路德會沐恩中／香港西班牙學校／大光德萃書院）"
+      "lastError": "4校失敗（南亞路德會沐恩中學／大光德萃書院／香港西班牙學校／聖公會莫壽增會督中學）"
     },
     "北區": {
-      "lastScannedAt": "2026-12-02T02:47:38Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "1校失敗（粉嶺禮賢會中學）"
+      "lastError": "1校失敗（上水官立中學）"
     },
     "南區": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
-      "lastError": "2校失敗（嘉諾撒聖心書院／香港仔工業學校）"
+      "lastError": "3校失敗（嘉諾撒聖心書院／香港仔工業學校／新會商會陳白沙紀念中學）"
     },
     "灣仔": {
-      "lastScannedAt": "2026-12-02T02:45:42Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
       "lastError": "2校失敗（聖保祿中學／聖保祿學校）"
     },
     "荃灣": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
-      "lastStatus": "ok"
+      "lastScannedAt": "2026-12-09T02:30:34Z",
+      "lastStatus": "partial",
+      "lastError": "2校失敗（仁濟醫院林百欣中學／紡織學會美國商會胡漢輝中學）"
     },
     "中西區": {
-      "lastScannedAt": "2026-12-02T02:45:42Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "ok"
     },
     "離島": {
-      "lastScannedAt": "2026-12-02T02:47:43Z",
+      "lastScannedAt": "2026-12-09T02:30:34Z",
       "lastStatus": "partial",
       "lastError": "3校失敗（佛教筏可紀念中學／港青基信書院／靈糧堂怡文中學）"
     }
@@ -1186,10 +1187,10 @@
       "荃灣",
       "離島"
     ],
-    "lastRotatedAt": "2026-12-02T02:55:44Z"
+    "lastRotatedAt": "2026-12-09T02:43:42Z"
   },
   "lightScan": {
-    "lastRanAt": "2026-12-02T02:45:16Z",
+    "lastRanAt": "2026-12-09T02:18:00Z",
     "lastStatus": "ok"
   }
 }
