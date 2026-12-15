@@ -2374,3 +2374,31 @@ html.events-filters-open {
     transition: none !important;
   }
 }
+
+/* Favourite preference ranking */
+.favorites-rank {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--ink, #0c2340);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.favorites-drag-handle {
+  flex: 0 0 auto;
+  cursor: grab;
+  color: var(--ink-soft, #5c6570);
+  font-size: 1.2rem;
+  line-height: 2rem;
+  touch-action: none;
+  user-select: none;
+}
+.favorites-item.is-dragging { opacity: 0.45; }
+.favorites-item.is-drop-target { outline: 2px dashed var(--accent, #e4572e); outline-offset: 2px; }
+.favorites-move-btn { min-width: 2.2rem; }
+.favorites-move-btn:disabled { opacity: 0.35; cursor: not-allowed; }

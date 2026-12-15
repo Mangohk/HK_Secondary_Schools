@@ -1030,6 +1030,18 @@ export class App {
     this.onListFiltersChanged({ prefsImmediate: true });
   }
 
+  /** Move a favourite to a new preference position (0-based) and persist. */
+  reorderFavorite(nameZh, toIndex) {
+    const from = this.favorites.indexOf(nameZh);
+    if (from < 0) return;
+    const to = Math.max(0, Math.min(this.favorites.length - 1, toIndex));
+    if (from === to) return;
+    this.favorites.splice(from, 1);
+    this.favorites.splice(to, 0, nameZh);
+    this.renderFavoritesManage();
+    this.onListFiltersChanged({ prefsImmediate: true });
+  }
+
   setFavoritesOnly(on) {
     this.filterFavoritesOnly = Boolean(on) && this.favorites.length > 0;
     this.syncFavoritesFilterChip();
@@ -1067,23 +1079,52 @@ export class App {
     const emptyEl = this.els.favoritesEmpty;
     if (!listEl || !emptyEl) return;
 
+    // Preference order: array order is the user's ranking (1st = most wanted).
     const names = this.favorites.slice();
-    if (this.sortMode === "seq") {
-      names.sort((a, b) => this.compareSchoolsBySeq(
-        this.schoolByName.get(a) || { nameZh: a, seq: "999" },
-        this.schoolByName.get(b) || { nameZh: b, seq: "999" },
-      ));
-    }
     const isEmpty = names.length === 0;
     emptyEl.hidden = !isEmpty;
     listEl.hidden = isEmpty;
     listEl.replaceChildren();
     if (isEmpty) return;
 
-    for (const nameZh of names) {
+    names.forEach((nameZh, rankIndex) => {
       const school = this.schoolByName.get(nameZh);
       const item = document.createElement("li");
       item.className = "favorites-item";
+      item.draggable = true;
+      item.dataset.favName = nameZh;
+      item.setAttribute("aria-label", `第 ${rankIndex + 1} 志願：${nameZh}，可拖拉改次序`);
+      item.addEventListener("dragstart", (e) => {
+        e.dataTransfer?.setData("text/plain", nameZh);
+        e.dataTransfer.effectAllowed = "move";
+        item.classList.add("is-dragging");
+      });
+      item.addEventListener("dragend", () => item.classList.remove("is-dragging"));
+      item.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        e.dataTransfer.dropEffect = "move";
+        item.classList.add("is-drop-target");
+      });
+      item.addEventListener("dragleave", () => item.classList.remove("is-drop-target"));
+      item.addEventListener("drop", (e) => {
+        e.preventDefault();
+        item.classList.remove("is-drop-target");
+        const dragged = e.dataTransfer?.getData("text/plain");
+        if (dragged && dragged !== nameZh) this.reorderFavorite(dragged, rankIndex);
+      });
+
+      const rank = document.createElement("span");
+      rank.className = "favorites-rank";
+      rank.textContent = String(rankIndex + 1);
+      rank.title = `第 ${rankIndex + 1} 志願`;
+      item.append(rank);
+
+      const handle = document.createElement("span");
+      handle.className = "favorites-drag-handle";
+      handle.textContent = "⠿";
+      handle.title = "拖拉改次序";
+      handle.setAttribute("aria-hidden", "true");
+      item.append(handle);
 
       const main = document.createElement("div");
       main.className = "favorites-item-main";
@@ -1184,6 +1225,24 @@ export class App {
         actions.append(none);
       }
 
+      const upBtn = document.createElement("button");
+      upBtn.type = "button";
+      upBtn.className = "btn btn-secondary favorites-move-btn";
+      upBtn.textContent = "↑";
+      upBtn.disabled = rankIndex === 0;
+      upBtn.setAttribute("aria-label", `將 ${nameZh} 上移一位`);
+      upBtn.addEventListener("click", () => this.reorderFavorite(nameZh, rankIndex - 1));
+      actions.append(upBtn);
+
+      const downBtn = document.createElement("button");
+      downBtn.type = "button";
+      downBtn.className = "btn btn-secondary favorites-move-btn";
+      downBtn.textContent = "↓";
+      downBtn.disabled = rankIndex === names.length - 1;
+      downBtn.setAttribute("aria-label", `將 ${nameZh} 下移一位`);
+      downBtn.addEventListener("click", () => this.reorderFavorite(nameZh, rankIndex + 1));
+      actions.append(downBtn);
+
       const removeBtn = document.createElement("button");
       removeBtn.type = "button";
       removeBtn.className = "btn btn-secondary btn-remove-fav";
@@ -1195,7 +1254,7 @@ export class App {
       item.append(actions);
       if (panel) item.append(panel);
       listEl.append(item);
-    }
+    });
   }
 
   /**
