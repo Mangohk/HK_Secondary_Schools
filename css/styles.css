@@ -1,4 +1,6 @@
 :root {
+  /* Lock light theme: stop browsers auto-darkening the page in dark mode. */
+  color-scheme: only light;
   --ink: #14231f;
   --ink-soft: #2c4038;
   --paper: #f3efe6;
@@ -2402,3 +2404,24 @@ html.events-filters-open {
 .favorites-item.is-drop-target { outline: 2px dashed var(--accent, #e4572e); outline-offset: 2px; }
 .favorites-move-btn { min-width: 2.2rem; }
 .favorites-move-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+/* --- Three improvements: compact mobile header, compare table --- */
+.favorites-compare { margin-top: 1.25rem; overflow-x: auto; }
+.favorites-compare h3 { margin: 0 0 0.5rem; font-size: 1rem; color: var(--ink); }
+.favorites-compare table { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: 0.9rem; background: rgba(255,255,255,0.72); }
+.favorites-compare th, .favorites-compare td { border: 1px solid var(--line); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+.favorites-compare th { background: var(--paper-2); color: var(--ink); white-space: nowrap; }
+.favorites-compare td:first-child { text-align: center; font-weight: 700; }
+@media (max-width: 640px) {
+  .site-header { padding: 0.6rem 0.85rem 0.4rem; }
+  .header-top { flex-wrap: nowrap; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
+  .brand-kicker { display: none; }
+  .brand { font-size: 1.35rem; }
+  .brand-sub { font-size: 0.78rem; margin-top: 0.1rem; }
+  .auth-mount { max-width: 45%; }
+  .auth-note, .auth-guest-hint { display: none; }
+  .auth-login-btn { min-height: 36px; padding: 0.25rem 0.6rem; font-size: 0.8rem; white-space: nowrap; }
+  .tabs { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0.2rem; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: 1 0 auto; min-height: 38px; padding: 0.35rem 0.7rem; font-size: 0.9rem; white-space: nowrap; }
+}
