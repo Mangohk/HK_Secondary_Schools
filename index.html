@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="only light" />
   <meta name="description" content="香港全港日間中學公開資料、升中項目與地圖距離查詢（教育局開放數據）" />
   <title>香港升中資訊網 · 全港中學資料與地圖</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,6 +50,8 @@
             <select id="list-sort" aria-label="學校排序">
               <option value="district" selected>按分區</option>
               <option value="seq">按編號</option>
+              <option value="name">按校名</option>
+              <option value="band">按 Band</option>
             </select>
           </label>
           <button type="button" class="btn btn-secondary toolbar-filter-toggle" id="list-filter-toggle" aria-expanded="false" aria-controls="list-filter-panel" aria-label="展開篩選">
@@ -57,7 +60,7 @@
         </div>
         <div class="toolbar-summary" id="list-filter-summary" hidden>
           <p class="toolbar-summary-text" id="list-filter-summary-text"></p>
-          <button type="button" class="btn btn-secondary toolbar-summary-clear" id="list-filter-clear" aria-label="清除分區、類型、民間組別與只看關注">清除</button>
+          <button type="button" class="btn btn-secondary toolbar-summary-clear" id="list-filter-clear" aria-label="清除分區、類型、民間組別、性別、宗教與只看關注">清除全部</button>
         </div>
         <div class="toolbar-panel" id="list-filter-panel">
           <div class="filter-row">
@@ -90,6 +93,26 @@
             </div>
           </div>
           <div class="filter-row">
+            <span class="filter-label">性別</span>
+            <div class="gender-filters" role="group" aria-label="學校性別篩選">
+              <button class="chip is-active" data-gender="all">全部</button>
+              <button class="chip" data-gender="男">男校</button>
+              <button class="chip" data-gender="女">女校</button>
+              <button class="chip" data-gender="男女">男女校</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">宗教</span>
+            <div class="religion-filters" role="group" aria-label="學校宗教篩選">
+              <button class="chip is-active" data-religion="all">全部</button>
+              <button class="chip" data-religion="基督教">基督教</button>
+              <button class="chip" data-religion="天主教">天主教</button>
+              <button class="chip" data-religion="佛教">佛教</button>
+              <button class="chip" data-religion="其他">其他宗教</button>
+              <button class="chip" data-religion="不適用">無宗教／不適用</button>
+            </div>
+          </div>
+          <div class="filter-row">
             <span class="filter-label">關注</span>
             <div class="favorites-filters" role="group" aria-label="關注學校篩選">
               <button type="button" class="chip" id="favorites-filter" aria-pressed="false" disabled>只看關注</button>
@@ -115,6 +138,7 @@
       <aside class="sources">
         <h2>資料來源與說明</h2>
         <ul>
+          <li>資料更新：2026-12-09（升中項目同步日期，見 <code>data/events.json</code> 的 <code>syncedAt</code> 與 <code>data/scan-state.json</code> 的 <code>updatedAt</code>；學校基本資料以教育局開放數據為準）。</li>
           <li>學校名單、地址、電話、網址、分區與座標主要參考教育局「學校位置及資料」開放數據（日間本地中學；不含特殊、國際、英基及夜校）。</li>
           <li>校名前面的三位編號（<code>seq</code>，例如 017）方便口述同搜尋。1 至 3 位純數字會按編號篩選；清單可改「按編號」排序。地圖同卡片內的地址、電話暫不顯示編號。內部仍用 12 位學校 id。</li>
           <li>「民間參考組別」主要參考第三方網站 <a href="https://dse.bigexam.hk/zh-hk/ssp" rel="noopener noreferrer" target="_blank">大考 BigExam</a>（dse.bigexam.hk）以文憑試表現等估算的中學組別，<strong>並非教育局官方評級</strong>；未有可靠對應的學校顯示「未知／不適用」。收生組別每年不同，請自行向學校／教育局核實。</li>
@@ -319,6 +343,7 @@
         <button type="button" id="favorites-empty-goto-list" class="btn btn-primary">瀏覽學校資料</button>
       </div>
       <ul id="favorites-list" class="favorites-list" aria-labelledby="favorites-title"></ul>
+      <div id="favorites-compare" class="favorites-compare" hidden></div>
     </section>
 
     <section id="panel-map" class="panel" role="tabpanel" aria-labelledby="tab-map" hidden>

@@ -66,6 +66,27 @@ function normalizePhoneHref(phone) {
   return phone.replace(/\s+/g, "");
 }
 
+/** Strip tracking params (gclid, utm_*, fbclid...) from school website URLs. */
+function cleanWebsiteUrl(url) {
+  if (!url) return "";
+  try {
+    const u = new URL(ensureUrl(url));
+    for (const key of [...u.searchParams.keys()]) {
+      if (/^(gclid|fbclid|msclkid|dclid|yclid|mc_cid|mc_eid)$/i.test(key) || /^utm_/i.test(key)) {
+        u.searchParams.delete(key);
+      }
+    }
+    return u.toString().replace(/\/$/, u.pathname === "/" ? "" : "/");
+  } catch {
+    return ensureUrl(url);
+  }
+}
+
+/** Data freshness shown beside the school count.
+ * Source: data/events.json syncedAt and data/scan-state.json updatedAt,
+ * both 2026-12-09. Update this when the data files are re-synced. */
+const DATA_UPDATED_LABEL = "資料更新：2026-12-09";
+
 function ensureUrl(url) {
   if (!url) return "";
   if (/^https?:\/\//i.test(url)) return url;
@@ -791,6 +812,9 @@ export class App {
     this.filterType = "all";
     this.filterBand = "all";
     this.filterDistrict = "all";
+    /** Session-only (not synced): gender / religion filters. */
+    this.filterGender = "all";
+    this.filterReligion = "all";
     this.eventStatus = "all";
     this.eventSchool = "all";
     /** Changelog panel only. Default date window is the last 30 Hong Kong days. */
@@ -875,6 +899,9 @@ export class App {
       favoritesManageLink: document.getElementById("favorites-manage-link"),
       eventsFavoritesManageLink: document.getElementById("events-favorites-manage-link"),
       favoritesList: document.getElementById("favorites-list"),
+      favoritesCompare: document.getElementById("favorites-compare"),
+      genderFilters: document.querySelector(".gender-filters"),
+      religionFilters: document.querySelector(".religion-filters"),
       favoritesEmpty: document.getElementById("favorites-empty"),
       favoritesMeta: document.getElementById("favorites-meta"),
       districtSelect: document.getElementById("district-select"),
@@ -1073,6 +1100,48 @@ export class App {
     }
   }
 
+  /** Side-by-side comparison table of favourites in preference order. */
+  renderFavoritesCompare(names) {
+    const host = this.els.favoritesCompare;
+    if (!host) return;
+    host.replaceChildren();
+    host.hidden = !names.length;
+    if (!names.length) return;
+    const title = document.createElement("h3");
+    title.textContent = "關注學校並排比較（按志願次序）";
+    host.append(title);
+    const table = document.createElement("table");
+    const head = document.createElement("thead");
+    head.innerHTML = "<tr><th>序號</th><th>校名</th><th>分區</th><th>類型</th><th>Band</th><th>電話</th><th>網址</th></tr>";
+    table.append(head);
+    const body = document.createElement("tbody");
+    names.forEach((nameZh, i) => {
+      const school = this.schoolByName.get(nameZh);
+      const tr = document.createElement("tr");
+      const website = school?.website ? cleanWebsiteUrl(school.website) : "";
+      const cells = [
+        String(i + 1),
+        nameZh,
+        school?.district || "—",
+        school?.type || "—",
+        school ? this.bandLabel(school.band || "未知") : "—",
+        school?.phone || "暫無電話",
+        website
+          ? `<a href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(website.replace(/^https?:\/\//i, ""))}</a>`
+          : "暫無網址",
+      ];
+      cells.forEach((cell, ci) => {
+        const td = document.createElement("td");
+        if (ci === 6) td.innerHTML = cell;
+        else td.textContent = cell;
+        tr.append(td);
+      });
+      body.append(tr);
+    });
+    table.append(body);
+    host.append(table);
+  }
+
   renderFavoritesManage() {
     this.syncFavoritesManageMeta();
     const listEl = this.els.favoritesList;
@@ -1085,6 +1154,7 @@ export class App {
     emptyEl.hidden = !isEmpty;
     listEl.hidden = isEmpty;
     listEl.replaceChildren();
+    this.renderFavoritesCompare(names);
     if (isEmpty) return;
 
     names.forEach((nameZh, rankIndex) => {
@@ -2324,6 +2394,10 @@ export class App {
     this.filterDistrict = "all";
     this.filterType = "all";
     this.filterBand = "all";
+    this.filterGender = "all";
+    this.filterReligion = "all";
+    this.syncChipGroup(this.els.genderFilters, "gender", "all");
+    this.syncChipGroup(this.els.religionFilters, "religion", "all");
     this.filterFavoritesOnly = false;
     this.query = "";
     this.syncDistrictSelect();
@@ -2346,6 +2420,12 @@ export class App {
     } else if (key === "band") {
       this.filterBand = "all";
       this.syncBandChips();
+    } else if (key === "gender") {
+      this.filterGender = "all";
+      this.syncChipGroup(this.els.genderFilters, "gender", "all");
+    } else if (key === "religion") {
+      this.filterReligion = "all";
+      this.syncChipGroup(this.els.religionFilters, "religion", "all");
     } else if (key === "query") {
       this.query = "";
       if (this.els.search) this.els.search.value = "";
@@ -2376,6 +2456,13 @@ export class App {
         ? "未知／不適用"
         : this.bandLabel(this.filterBand);
       items.push({ key: "band", label: `民間組別：${bandText}` });
+    }
+    if (this.filterGender !== "all") {
+      const g = { "男": "男校", "女": "女校", "男女": "男女校" }[this.filterGender] || this.filterGender;
+      items.push({ key: "gender", label: `性別：${g}` });
+    }
+    if (this.filterReligion !== "all") {
+      items.push({ key: "religion", label: `宗教：${this.filterReligion === "其他" ? "其他宗教" : this.filterReligion}` });
     }
     if (this.query) {
       items.push({ key: "query", label: `搜尋：${this.query}` });
@@ -2433,7 +2520,7 @@ export class App {
     if (this.els.listSort) {
       this.els.listSort.addEventListener("change", () => {
         const value = this.els.listSort.value;
-        this.sortMode = value === "seq" ? "seq" : "district";
+        this.sortMode = ["seq", "name", "band"].includes(value) ? value : "district";
         this.visibleCount = this.pageSize;
         this.renderList();
         this.populateEventSchoolFilter();
@@ -2456,6 +2543,28 @@ export class App {
         if (!btn) return;
         this.filterBand = btn.dataset.band;
         this.syncBandChips();
+        this.onListFiltersChanged();
+        this.setListFiltersExpanded(false);
+      });
+    }
+
+    if (this.els.genderFilters) {
+      this.els.genderFilters.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-gender]");
+        if (!btn) return;
+        this.filterGender = btn.dataset.gender;
+        this.syncChipGroup(this.els.genderFilters, "gender", this.filterGender);
+        this.onListFiltersChanged();
+        this.setListFiltersExpanded(false);
+      });
+    }
+
+    if (this.els.religionFilters) {
+      this.els.religionFilters.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-religion]");
+        if (!btn) return;
+        this.filterReligion = btn.dataset.religion;
+        this.syncChipGroup(this.els.religionFilters, "religion", this.filterReligion);
         this.onListFiltersChanged();
         this.setListFiltersExpanded(false);
       });
@@ -2629,6 +2738,12 @@ export class App {
     if (this.filterBand !== "all") {
       parts.push(this.filterBand === "未知" ? "未知／不適用" : this.bandLabel(this.filterBand));
     }
+    if (this.filterGender !== "all") {
+      parts.push({ "男": "男校", "女": "女校", "男女": "男女校" }[this.filterGender] || this.filterGender);
+    }
+    if (this.filterReligion !== "all") {
+      parts.push(this.filterReligion === "其他" ? "其他宗教" : this.filterReligion);
+    }
     if (this.filterFavoritesOnly && this.favorites.length > 0) {
       parts.push(`只看關注（${this.favorites.length}）`);
     }
@@ -2673,6 +2788,10 @@ export class App {
     this.setSharedDistrict("all");
     this.filterType = "all";
     this.filterBand = "all";
+    this.filterGender = "all";
+    this.filterReligion = "all";
+    this.syncChipGroup(this.els.genderFilters, "gender", "all");
+    this.syncChipGroup(this.els.religionFilters, "religion", "all");
     this.filterFavoritesOnly = false;
     this.syncEventSchoolSelect();
     this.syncChipGroup(this.els.filters, "type", "all");
@@ -2851,6 +2970,13 @@ export class App {
       if (this.filterType !== "all" && s.type !== this.filterType) return false;
       const band = s.band || "未知";
       if (this.filterBand !== "all" && band !== this.filterBand) return false;
+      if (this.filterGender !== "all" && s.gender !== this.filterGender) return false;
+      if (this.filterReligion !== "all") {
+        const religion = s.religion || "不適用";
+        if (this.filterReligion === "其他") {
+          if (["基督教", "天主教", "佛教", "不適用"].includes(religion)) return false;
+        } else if (religion !== this.filterReligion) return false;
+      }
       return this.schoolMatchesQuery(s);
     });
   }
@@ -2859,6 +2985,15 @@ export class App {
     const list = this.filteredSchools().slice();
     if (this.sortMode === "seq") {
       list.sort((a, b) => this.compareSchoolsBySeq(a, b));
+      return list;
+    }
+    if (this.sortMode === "name") {
+      list.sort((a, b) => a.nameZh.localeCompare(b.nameZh, "zh-Hant"));
+      return list;
+    }
+    if (this.sortMode === "band") {
+      const rank = (s) => (["1", "2", "3"].includes(s.band) ? Number(s.band) : 9);
+      list.sort((a, b) => rank(a) - rank(b) || a.nameZh.localeCompare(b.nameZh, "zh-Hant"));
       return list;
     }
     list.sort((a, b) => {
@@ -2906,7 +3041,7 @@ export class App {
     const district = this.effectiveFilterDistrict();
     const districtNote = district === "all" ? "" : ` · ${district}`;
     this.els.resultCount.textContent =
-      `顯示 ${list.length} / ${this.schools.length} 所中學${districtNote}`;
+      `顯示 ${list.length} / ${this.schools.length} 所中學${districtNote} · ${DATA_UPDATED_LABEL}`;
     this.updateListFilterSummary();
     const isEmpty = list.length === 0;
     if (this.els.listEmpty) {
@@ -2971,10 +3106,10 @@ export class App {
         ["地址", school.addressZh],
         ["電話", school.phone
           ? `<a href="tel:${normalizePhoneHref(school.phone)}">${escapeHtml(school.phone)}</a>`
-          : "—"],
+          : "暫無電話"],
         ["網址", school.website
-          ? `<a href="${escapeHtml(ensureUrl(school.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(school.website.replace(/^https?:\/\//i, ""))}</a>`
-          : "—"],
+          ? `<a href="${escapeHtml(cleanWebsiteUrl(school.website))}" target="_blank" rel="noopener noreferrer">${escapeHtml(cleanWebsiteUrl(school.website).replace(/^https?:\/\//i, ""))}</a>`
+          : "暫無網址"],
       ];
       meta.innerHTML = rows
         .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
