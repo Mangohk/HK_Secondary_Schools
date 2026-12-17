@@ -6825,6 +6825,2779 @@
       "sourceUrl": "https://www.skhlkyss.edu.hk/",
       "prNumber": 82,
       "batchId": "weekly-2026-12-09"
+    },
+    {
+      "id": "cl-20261217-001",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6302",
+      "eventType": "面試",
+      "title": "中華傳道會劉永生中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "中華傳道會劉永生中學"
+      ],
+      "schoolIds": [
+        "529990000233"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lws.edu.hk/sites/default/files/files/zhong_yi_zi_xing_shou_sheng_xue_wei_shen_qing_biao_2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-002",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6303",
+      "eventType": "面試",
+      "title": "中華基督教會桂華山中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "中華基督教會桂華山中學"
+      ],
+      "schoolIds": [
+        "170216000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://ccckws.edu.hk/index.php/2026/11/05/application-guidelines-for-the-admission-of-secondary-one-discretionary-places/?lang=zh",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-003",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6304",
+      "eventType": "面試",
+      "title": "寶血女子中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "寶血女子中學"
+      ],
+      "schoolIds": [
+        "513300000233"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.pbss.edu.hk/download/document/a78c8bc8d53641f19c013ffb6f9fe591.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-004",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6305",
+      "eventType": "面試",
+      "title": "嶺南中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "嶺南中學"
+      ],
+      "schoolIds": [
+        "171042000233"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lingnan.edu.hk/it-school/info/site/uploader/2526/Application_Form_for_S1_%20Admission_2027-28.pdf?wid=317",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-005",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6306",
+      "eventType": "面試",
+      "title": "張振興伉儷書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "張振興伉儷書院"
+      ],
+      "schoolIds": [
+        "170526000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cghc.edu.hk/schoolsite/index.php?page=admission_f1",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-006",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6307",
+      "eventType": "面試",
+      "title": "慈幼英文學校 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "慈幼英文學校"
+      ],
+      "schoolIds": [
+        "210528000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ssshk.edu.hk/CustomPage/51/Secondary_One_Discretionary_Places_Admission_Criteria_and_Notes2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-007",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6308",
+      "eventType": "面試",
+      "title": "文理書院(香港) 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "文理書院(香港)"
+      ],
+      "schoolIds": [
+        "212431000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cognitiohk.edu.hk/zh/res/common/s1admission.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-008",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6309",
+      "eventType": "面試",
+      "title": "港島民生書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "港島民生書院"
+      ],
+      "schoolIds": [
+        "530018000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www2.imsc.edu.hk/gallery/webcontent/s1dp/AppS1DP_202728Note.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-009",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6310",
+      "eventType": "面試",
+      "title": "筲箕灣官立中學 中一自行分配學位第一輪面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "筲箕灣官立中學"
+      ],
+      "schoolIds": [
+        "510440000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.sgss.edu.hk/sites/default/files/files/fillable_s1_dp_application_form_for_2027_28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-010",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6311",
+      "eventType": "面試",
+      "title": "聖馬可中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "聖馬可中學"
+      ],
+      "schoolIds": [
+        "514110000233"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.stmarks.edu.hk/web/en/site/view?name=Form+1+Admissions",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-011",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6312",
+      "eventType": "面試",
+      "title": "香港中國婦女會中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "香港中國婦女會中學"
+      ],
+      "schoolIds": [
+        "215139000133"
+      ],
+      "districts": [
+        "東區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.hkcwcc.edu.hk/sites/default/files/explan-notice-2728-c.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-012",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6313",
+      "eventType": "面試",
+      "title": "佛教黃鳳翎中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "佛教黃鳳翎中學"
+      ],
+      "schoolIds": [
+        "511307000133"
+      ],
+      "districts": [
+        "灣仔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bwflc.edu.hk/CustomPage/46/Application_Form_自行收生_2027-2028_(1).pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-013",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6314",
+      "eventType": "面試",
+      "title": "北角協同中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "北角協同中學"
+      ],
+      "schoolIds": [
+        "170178000133"
+      ],
+      "districts": [
+        "灣仔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.clsnp.edu.hk/wp-content/uploads/2026/12/F.1-SSPA中一自行支配學位_放上網27-28_whole.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-014",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6401",
+      "eventType": "開放日",
+      "title": "明愛元朗陳震夏中學 開放日2026",
+      "summary": "新增 19/12",
+      "schools": [
+        "明愛元朗陳震夏中學"
+      ],
+      "schoolIds": [
+        "270156000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chsc.hk/show_sch_open_day.php?lang_id=2&id=7377",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-015",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6451",
+      "eventType": "面試",
+      "title": "嘉諾撒培德書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "嘉諾撒培德書院"
+      ],
+      "schoolIds": [
+        "316377000133"
+      ],
+      "districts": [
+        "南區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ptcc.edu.hk/uploads/Office/files/S1%20DP%20Admission%20Guideline%202026%20Sept%20Admission%20(2026-2027)%20CHI.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-016",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6452",
+      "eventType": "面試",
+      "title": "嘉諾撒聖心書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "嘉諾撒聖心書院"
+      ],
+      "schoolIds": [
+        "510203000133"
+      ],
+      "districts": [
+        "南區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://shcc.edu.hk/Admission/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-017",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6453",
+      "eventType": "面試",
+      "title": "聖公會呂明才中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "聖公會呂明才中學"
+      ],
+      "schoolIds": [
+        "170690000133"
+      ],
+      "districts": [
+        "南區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.skhlmc.edu.hk/en/content.php?wid=299",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-018",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6454",
+      "eventType": "面試",
+      "title": "香港仔浸信會呂明才書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "香港仔浸信會呂明才書院"
+      ],
+      "schoolIds": [
+        "214485000233"
+      ],
+      "districts": [
+        "南區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://ablmcc.edu.hk/sites/default/files/download/02azhong_yi_zi_xing_shou_sheng_zhang_cheng_26-27.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-019",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6455",
+      "eventType": "面試",
+      "title": "保良局姚連生中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 23/1",
+      "schools": [
+        "保良局姚連生中學"
+      ],
+      "schoolIds": [
+        "190349000133"
+      ],
+      "districts": [
+        "荃灣區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plkylsc.edu.hk/tc/secondary-1-admission",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-020",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6456",
+      "eventType": "面試",
+      "title": "保良局李城璧中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "保良局李城璧中學"
+      ],
+      "schoolIds": [
+        "190330000133"
+      ],
+      "districts": [
+        "荃灣區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plklsp.edu.hk/wp-content/uploads/27-28-Discretionary-Places-Admission-Criteria-.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-021",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6457",
+      "eventType": "面試",
+      "title": "廖寶珊紀念書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "廖寶珊紀念書院"
+      ],
+      "schoolIds": [
+        "190462000133"
+      ],
+      "districts": [
+        "荃灣區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lpsmc.edu.hk/attachment/upload/files/popup/26-27/中一自行分配學位通告 (2027-28入讀).pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-022",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6458",
+      "eventType": "面試",
+      "title": "荃灣聖芳濟中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "荃灣聖芳濟中學"
+      ],
+      "schoolIds": [
+        "190012000133"
+      ],
+      "districts": [
+        "荃灣區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.sfxs.edu.hk/tc/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%EF%BC%882027%E5%B9%B49%E6%9C%88%E5%85%A5%E8%AE%80%E4%B8%AD%E4%B8%80%EF%BC%89",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-023",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6459",
+      "eventType": "面試",
+      "title": "明愛胡振中書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "明愛胡振中書院"
+      ],
+      "schoolIds": [
+        "283495000333"
+      ],
+      "districts": [
+        "離島區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cwcc.edu.hk/sites/default/files/sites/default/files/2026_sspa_information_and_admission_procedure.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-024",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6460",
+      "eventType": "面試",
+      "title": "嗇色園主辦可譽中學暨可譽小學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "嗇色園主辦可譽中學暨可譽小學"
+      ],
+      "schoolIds": [
+        "522074000233"
+      ],
+      "districts": [
+        "離島區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://ss.hoyu.edu.hk/%e4%b8%ad%e4%b8%80%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-025",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6601",
+      "eventType": "面試",
+      "title": "五旬節中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "五旬節中學"
+      ],
+      "schoolIds": [
+        "214426000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.pentecostalschool.edu.hk/sites/default/files/download/2728_zhong_yi_zi_xing_fen_pei_xue_wei_ru_xue_shen_qing_xu_zhi_20261104_final.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-026",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6602",
+      "eventType": "面試",
+      "title": "基督教女青年會丘佐榮中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "基督教女青年會丘佐榮中學"
+      ],
+      "schoolIds": [
+        "170380000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.htyc.edu.hk/web/content.php?wid=367",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-027",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6603",
+      "eventType": "面試",
+      "title": "文理書院(九龍) 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "文理書院(九龍)"
+      ],
+      "schoolIds": [
+        "214752000233"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cckln.edu.hk/en/res/Others/S1%20DP_2027-2028%20(Jan%202027)_note.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-028",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6604",
+      "eventType": "面試",
+      "title": "旅港開平商會中學 中一自行分配學位第一輪網上面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "旅港開平商會中學"
+      ],
+      "schoolIds": [
+        "170607000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-029",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6605",
+      "eventType": "面試",
+      "title": "旅港開平商會中學 中一自行分配學位第二輪實體面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "旅港開平商會中學"
+      ],
+      "schoolIds": [
+        "170607000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.hpccss.edu.hk/sites/default/files/files/2027-28_zhong_yi_zi_xing_fen_pei_shou_sheng_xiang_qing_.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-030",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6606",
+      "eventType": "面試",
+      "title": "聖公會蔡功譜中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "聖公會蔡功譜中學"
+      ],
+      "schoolIds": [
+        "170658000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tkp.edu.hk/web/%E7%94%B3%E8%AB%8B%E5%85%A5%E5%AD%B8/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-031",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6607",
+      "eventType": "面試",
+      "title": "華英中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "華英中學"
+      ],
+      "schoolIds": [
+        "170313000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.waying.edu.hk/attachment/upload/files/S1%20Discretionary%20Places-Application%20Guidelines%20%26%20Form%202027-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-032",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6608",
+      "eventType": "面試",
+      "title": "賽馬會官立中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 5/3",
+      "schools": [
+        "賽馬會官立中學"
+      ],
+      "schoolIds": [
+        "510092000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.jcgss.edu.hk/sites/default/files/download/2027-2028%E5%B9%B4%E5%BA%A6%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5%28%E4%B8%AD%E6%96%87%E7%89%88%29_0.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-033",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6609",
+      "eventType": "面試",
+      "title": "鄧鏡波學校 中一自行分配學位面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "鄧鏡波學校"
+      ],
+      "schoolIds": [
+        "132209000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tangkingpo.edu.hk/wp-content/uploads/2026/12/鄧鏡波學校_2027-2028_中一自行分配學位申請指引.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-034",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6610",
+      "eventType": "面試",
+      "title": "順德聯誼總會胡兆熾中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "順德聯誼總會胡兆熾中學"
+      ],
+      "schoolIds": [
+        "170593000133"
+      ],
+      "districts": [
+        "九龍城區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.stfaswc.edu.hk/attachment/upload/files/Admission/%E9%A0%86%E5%BE%B7%E8%81%AF%E8%AA%BC%E7%B8%BD%E6%9C%83%E8%83%A1%E5%85%86%E7%86%BE%E4%B8%AD%E5%AD%B8%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5(2027%E5%B9%B49%E6%9C%88%E5%85%A5%E5%AD%B8).pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-035",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6611",
+      "eventType": "面試",
+      "title": "五旬節林漢光中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "五旬節林漢光中學"
+      ],
+      "schoolIds": [
+        "190438000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plhks.edu.hk/en/content.php?wid=335",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-036",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6612",
+      "eventType": "面試",
+      "title": "五育中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "五育中學"
+      ],
+      "schoolIds": [
+        "513067000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.nyss.edu.hk/sites/default/files/files/2627_2728_zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_biao_20261204.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-037",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6613",
+      "eventType": "面試",
+      "title": "佛教覺光法師中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 8/3",
+      "schools": [
+        "佛教覺光法師中學"
+      ],
+      "schoolIds": [
+        "190217000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bkkss.edu.hk/DataStore/Upload/popup/20261215-1653/Schedule%20of%20Application%20for%20S.1%20Discretionary%20Places%202027-2028.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-038",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6614",
+      "eventType": "面試",
+      "title": "博愛醫院陳楷紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "博愛醫院陳楷紀念中學"
+      ],
+      "schoolIds": [
+        "190764000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.pohck.edu.hk/tc/content.php?wid=78",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-039",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6615",
+      "eventType": "面試",
+      "title": "基督書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "基督書院"
+      ],
+      "schoolIds": [
+        "132764000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ccst.edu.hk/wp-content/uploads/2026/11/2027-28_中一自行分配學位申請章程及申請表.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-040",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6616",
+      "eventType": "面試",
+      "title": "曾璧山(崇蘭)中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "曾璧山(崇蘭)中學"
+      ],
+      "schoolIds": [
+        "190780000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tpsslss.edu.hk/sites/default/files/27-28_zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_xu_zhi_v1.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-041",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6617",
+      "eventType": "面試",
+      "title": "梁文燕紀念中學(沙田) 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "梁文燕紀念中學(沙田)"
+      ],
+      "schoolIds": [
+        "510076000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.hlmssst.edu.hk/download/directLinkFile/b7e4ecb2dfcb42f1b724ada9e421a620.pdf?v=2026121506&amp;nnnid=63",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-042",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6618",
+      "eventType": "面試",
+      "title": "聖公會林裘謀中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "聖公會林裘謀中學"
+      ],
+      "schoolIds": [
+        "190209000133"
+      ],
+      "districts": [
+        "沙田區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.skhlkmss.edu.hk/uploads/files/Admission/01_Notice%20for%20S1%20DP%20application_2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-043",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6751",
+      "eventType": "開放日",
+      "title": "中華基督教會銘基書院 開放日",
+      "summary": "新增 19/12",
+      "schools": [
+        "中華基督教會銘基書院"
+      ],
+      "schoolIds": [
+        "170305000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://cccmkc.edu.hk/en/activity/%E9%96%8B%E6%94%BE%E6%97%A5%E5%8F%8A%E5%8D%87%E4%B8%AD%E7%B0%A1%E4%BB%8B%E6%9C%83",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-044",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6752",
+      "eventType": "面試",
+      "title": "中華基督教會銘基書院 中一自行分配學位第一輪面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "中華基督教會銘基書院"
+      ],
+      "schoolIds": [
+        "170305000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://cccmkc.edu.hk/sites/default/files/files/dp_application_guidelines_for_2027_admission.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-045",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6753",
+      "eventType": "面試",
+      "title": "九龍三育中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 7/3",
+      "schools": [
+        "九龍三育中學"
+      ],
+      "schoolIds": [
+        "131814000333"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ksyss.edu.hk/CustomPage/11/中一自行分配學位申請表27-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-046",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6754",
+      "eventType": "面試",
+      "title": "基督教香港信義會信義中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "基督教香港信義會信義中學"
+      ],
+      "schoolIds": [
+        "135712000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lss.edu.hk/sites/default/files/files/zi_xing_shou_sheng_shen_qing_zhong_yi_ji_jiao_xue_yu_yan_an_pai_ji_shen_qing_biao_ge_2026-27ru_xue_.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-047",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6755",
+      "eventType": "面試",
+      "title": "真光女書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "真光女書院"
+      ],
+      "schoolIds": [
+        "170631000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://d2dfteklrodxua.cloudfront.net/wp-content/uploads/2026/11/21091725/S1-App-Secondary-One-Discretionary-Places2025-2027pdf-1.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-048",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6756",
+      "eventType": "面試",
+      "title": "聖芳濟書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "聖芳濟書院"
+      ],
+      "schoolIds": [
+        "210277000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.sfxc.edu.hk/images/sfxc/SFXC_F1_Guidelines_2728.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-049",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6757",
+      "eventType": "面試",
+      "title": "麗澤中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "麗澤中學"
+      ],
+      "schoolIds": [
+        "512605000133"
+      ],
+      "districts": [
+        "油尖旺區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.laichack.edu.hk/CustomPage/144/sspa_dp_2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-050",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6758",
+      "eventType": "面試",
+      "title": "寶血會上智英文書院 中一自行分配學位第一輪面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "寶血會上智英文書院"
+      ],
+      "schoolIds": [
+        "213845000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.htc.edu.hk/files/20261109-F1%20Application%20Form%2027-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-051",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6759",
+      "eventType": "面試",
+      "title": "寶血會上智英文書院 中一自行分配學位第二輪面試（2027/28）",
+      "summary": "新增 14/3",
+      "schools": [
+        "寶血會上智英文書院"
+      ],
+      "schoolIds": [
+        "213845000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.htc.edu.hk/files/20261109-Guidelines%20for%20Application%202027-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-052",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6760",
+      "eventType": "面試",
+      "title": "德貞女子中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 23/1",
+      "schools": [
+        "德貞女子中學"
+      ],
+      "schoolIds": [
+        "170852000233"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tackching.edu.hk/sites/default/files/download/2627%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%A1%A8_3_0.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-053",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6761",
+      "eventType": "面試",
+      "title": "德雅中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "德雅中學"
+      ],
+      "schoolIds": [
+        "310042000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://taknga.edu.hk/wp-content/uploads/2026/11/2027-28-S1-DP-Application-form.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-054",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6762",
+      "eventType": "面試",
+      "title": "惠僑英文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "惠僑英文中學"
+      ],
+      "schoolIds": [
+        "131318000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.wkc.edu.hk/upload/2026/11/902788fb6a6822f38dd2210f1d0a8300.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-055",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6763",
+      "eventType": "面試",
+      "title": "聖母玫瑰書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "聖母玫瑰書院"
+      ],
+      "schoolIds": [
+        "170500000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.olr.edu.hk/images/olr_website_media/06_admission/01_Admission/27-28/Notes%20on%20application%201a%20eng%20_2027-2028%201.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-056",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6764",
+      "eventType": "面試",
+      "title": "英華書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 16/1",
+      "schools": [
+        "英華書院"
+      ],
+      "schoolIds": [
+        "515027000233"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.yingwa.edu.hk/index.php?s=3_48",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-057",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6765",
+      "eventType": "面試",
+      "title": "路德會協同中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "路德會協同中學"
+      ],
+      "schoolIds": [
+        "132756000133"
+      ],
+      "districts": [
+        "深水埗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cls.edu.hk/tc/news_detail.php?id=354",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-058",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6766",
+      "eventType": "面試",
+      "title": "中華基督教會基智中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "中華基督教會基智中學"
+      ],
+      "schoolIds": [
+        "512281000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.keichi.edu.hk/CustomPage/6/Notes2026.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-059",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6767",
+      "eventType": "面試",
+      "title": "仁濟醫院羅陳楚思中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "仁濟醫院羅陳楚思中學"
+      ],
+      "schoolIds": [
+        "541842000233"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ychlccsc.edu.hk/download/document/e383ce8a8172429e9359d684267e2c23.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-060",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6768",
+      "eventType": "面試",
+      "title": "佛教何南金中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "佛教何南金中學"
+      ],
+      "schoolIds": [
+        "270172000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://bhnkc.edu.hk/%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-061",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6769",
+      "eventType": "面試",
+      "title": "基督教聖約教會堅樂中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "基督教聖約教會堅樂中學"
+      ],
+      "schoolIds": [
+        "214957000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.holmglad.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=57&amp;pageId=129&amp;nnnid=60",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-062",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6770",
+      "eventType": "面試",
+      "title": "天主教普照中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "天主教普照中學"
+      ],
+      "schoolIds": [
+        "170429000233"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.pochiu.edu.hk/sites/default/files/files/zhong_yi_zi_xing_fen_pei_xue_wei_xu_zhi_2027nian_9yue_ru_xue_.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-063",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6771",
+      "eventType": "面試",
+      "title": "寧波公學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "寧波公學"
+      ],
+      "schoolIds": [
+        "214477000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.npc.edu.hk/sites/default/files/files/2025-2027_sspa_ok.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-064",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6772",
+      "eventType": "面試",
+      "title": "慕光英文書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "慕光英文書院"
+      ],
+      "schoolIds": [
+        "133477000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.mukuang.edu.hk/%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-065",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6773",
+      "eventType": "面試",
+      "title": "聖若瑟英文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "聖若瑟英文中學"
+      ],
+      "schoolIds": [
+        "170844000233"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.sjacs.edu.hk/attachment/upload/files/content/admission/27-28/Secondary%20School%20Places%20Application%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%202027-2028_%202026.11.13_2.0.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-066",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6774",
+      "eventType": "面試",
+      "title": "觀塘瑪利諾書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "觀塘瑪利諾書院"
+      ],
+      "schoolIds": [
+        "170518000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ktmc.edu.hk/sites/default/files/S1DP/KTMC_S1_Application_Guideline_2027-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-067",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6775",
+      "eventType": "面試",
+      "title": "順利天主教中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "順利天主教中學"
+      ],
+      "schoolIds": [
+        "170968000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.slcss.edu.hk/sites/default/files/files/s1_discretionary_place_application_form_2027-2028_eng.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-068",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6776",
+      "eventType": "面試",
+      "title": "香港道教聯合會青松中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "香港道教聯合會青松中學"
+      ],
+      "schoolIds": [
+        "170933000133"
+      ],
+      "districts": [
+        "觀塘區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ccss.edu.hk/attachment/upload/files/document/2025_2027%E5%B9%B4%E5%BA%A6%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D-cc.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-069",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6777",
+      "eventType": "面試",
+      "title": "佛教志蓮中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "佛教志蓮中學"
+      ],
+      "schoolIds": [
+        "527467000233"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.clbss.edu.hk/%E7%94%B3%E8%AB%8B%E4%B8%AD%E4%B8%80%E5%AD%B8%E4%BD%8D%E8%BE%A6%E6%B3%95",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-070",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6778",
+      "eventType": "面試",
+      "title": "彩虹邨天主教英文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "彩虹邨天主教英文中學"
+      ],
+      "schoolIds": [
+        "170046000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.choihung.edu.hk/CustomPage/340/2027-28申請自行分配中一學位手續.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-071",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6779",
+      "eventType": "面試",
+      "title": "德愛中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "德愛中學"
+      ],
+      "schoolIds": [
+        "170496000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.takoi.edu.hk/content.php?wid=73",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-072",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6780",
+      "eventType": "面試",
+      "title": "李求恩紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "李求恩紀念中學"
+      ],
+      "schoolIds": [
+        "170143000133"
+      ],
+      "districts": [
+        "黃大仙區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lkyms.edu.hk/sites/default/files/files/2728_zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_xu_zhi_eng.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-073",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6901",
+      "eventType": "面試",
+      "title": "中華基督教會基元中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "中華基督教會基元中學"
+      ],
+      "schoolIds": [
+        "190241000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://ccckyc.edu.hk/wp-content/uploads/2026/11/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E6%94%B6%E7%94%9F%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-074",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6902",
+      "eventType": "面試",
+      "title": "中華基督教會基朗中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "中華基督教會基朗中學"
+      ],
+      "schoolIds": [
+        "190250000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.keilong.edu.hk/attachment/upload/files/S1%20Discretionary%20Places%20Notes%202027%20%28eng%29%281%29.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-075",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6903",
+      "eventType": "面試",
+      "title": "佛教茂峰法師紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 21/2",
+      "schools": [
+        "佛教茂峰法師紀念中學"
+      ],
+      "schoolIds": [
+        "524530000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bmf.edu.hk/page/68/?m=8651047224344&amp;s=1789117023126",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-076",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6904",
+      "eventType": "面試",
+      "title": "元朗天主教中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "元朗天主教中學"
+      ],
+      "schoolIds": [
+        "516970000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ylcss.edu.hk/uploads/pages/10/files/2728_%20S1%20Discretionary%20Places%20leaflet_Application%20form.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-077",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6905",
+      "eventType": "面試",
+      "title": "基督教香港信義會元朗信義中學 中一自行分配學位第一次面試（2027/28）",
+      "summary": "新增 23/1",
+      "schools": [
+        "基督教香港信義會元朗信義中學"
+      ],
+      "schoolIds": [
+        "151335000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.yll.edu.hk/wp-content/uploads/2026/11/%E4%B8%AD%E4%B8%80%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%E5%8F%8A%E5%A1%AB%E8%A1%A8%E9%9C%80%E7%9F%A52728.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-078",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6906",
+      "eventType": "面試",
+      "title": "基督教香港信義會元朗信義中學 中一自行分配學位第二次面試（2027/28）",
+      "summary": "新增 30/1",
+      "schools": [
+        "基督教香港信義會元朗信義中學"
+      ],
+      "schoolIds": [
+        "151335000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.yll.edu.hk/wp-content/uploads/2026/11/%E4%B8%AD%E4%B8%80%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%94%B3%E8%AB%8B%E8%A1%A8%E5%8F%8A%E5%A1%AB%E8%A1%A8%E9%9C%80%E7%9F%A52728.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-079",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6907",
+      "eventType": "面試",
+      "title": "基督教香港信義會宏信書院 中一自行分配學位入學申請面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "基督教香港信義會宏信書院"
+      ],
+      "schoolIds": [
+        "579530000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.luac.edu.hk/wp-content/uploads/2026/12/2027_2028-Notes-on-Year-7-Admissions2nd-Round.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-080",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6908",
+      "eventType": "面試",
+      "title": "天主教培聖中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 23/1",
+      "schools": [
+        "天主教培聖中學"
+      ],
+      "schoolIds": [
+        "510580000233"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.puishing.edu.hk/sites/default/files/download/2025-2027%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-081",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6909",
+      "eventType": "面試",
+      "title": "天水圍香島中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "天水圍香島中學"
+      ],
+      "schoolIds": [
+        "541532000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://admission.heungto.net/event/3085",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-082",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6910",
+      "eventType": "面試",
+      "title": "東華三院郭一葦中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "東華三院郭一葦中學"
+      ],
+      "schoolIds": [
+        "517011000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.twghkywc.edu.hk/node/1018",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-083",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6911",
+      "eventType": "面試",
+      "title": "東華三院馬振玉紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "東華三院馬振玉紀念中學"
+      ],
+      "schoolIds": [
+        "250740000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cyma.edu.hk/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-084",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6912",
+      "eventType": "面試",
+      "title": "裘錦秋中學(元朗) 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "裘錦秋中學(元朗)"
+      ],
+      "schoolIds": [
+        "230286000233"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://jccssyl.edu.hk/wp-content/uploads/2027-28-s1-dp-notes-1.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-085",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6913",
+      "eventType": "面試",
+      "title": "趙聿修紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "趙聿修紀念中學"
+      ],
+      "schoolIds": [
+        "510491000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.clsmss.edu.hk/uploads/files/School%20Profile/Admission/2026-27/12%20DP%20Application%20Guideline%20(Eng%20%26%20Chi)%20V01.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-086",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6914",
+      "eventType": "面試",
+      "title": "金巴崙長老會耀道中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "金巴崙長老會耀道中學"
+      ],
+      "schoolIds": [
+        "560499000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cpcydss.edu.hk/userUpload/attachment/60191796885644b7b0af3b33287c56.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-087",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6915",
+      "eventType": "面試",
+      "title": "香港中文大學校友會聯會張煊昌中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "香港中文大學校友會聯會張煊昌中學"
+      ],
+      "schoolIds": [
+        "190837000133"
+      ],
+      "districts": [
+        "元朗區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tcss.edu.hk/wp-content/uploads/本校中一自行分配學位申請須知-ENG-School-Website-20261127.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-088",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6916",
+      "eventType": "面試",
+      "title": "中華基督教會譚李麗芬紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "中華基督教會譚李麗芬紀念中學"
+      ],
+      "schoolIds": [
+        "270202000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tllf.edu.hk/upload/2026/09/6e4defda6f0cac031a145bdc2533c980.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-089",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6917",
+      "eventType": "面試",
+      "title": "仁濟醫院第二中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "仁濟醫院第二中學"
+      ],
+      "schoolIds": [
+        "191671000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ych2ss.edu.hk/attachment/upload/files/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E8%A1%A8.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-090",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6918",
+      "eventType": "面試",
+      "title": "保良局百周年李兆忠紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "保良局百周年李兆忠紀念中學"
+      ],
+      "schoolIds": [
+        "230774000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plkc.edu.hk/wp-content/uploads/2026/12/SSPA-1-中一自行分配學位申請須知-2728.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-091",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6919",
+      "eventType": "面試",
+      "title": "嗇色園主辦可藝中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "嗇色園主辦可藝中學"
+      ],
+      "schoolIds": [
+        "270105000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.hongai.edu.hk/tc/content.php?wid=13",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-092",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6920",
+      "eventType": "面試",
+      "title": "宣道中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "宣道中學"
+      ],
+      "schoolIds": [
+        "311103000233"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cactm.edu.hk/~home/index/signup/ApplicationNotice_2728_1.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-093",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6921",
+      "eventType": "面試",
+      "title": "崇真書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "崇真書院"
+      ],
+      "schoolIds": [
+        "210137000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ttc.edu.hk/uploads/pages/4/files/s1_2027/2027_0_中一自行分配學位申請注意事項.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-094",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6922",
+      "eventType": "面試",
+      "title": "東華三院辛亥年總理中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "東華三院辛亥年總理中學"
+      ],
+      "schoolIds": [
+        "190292000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.shd.edu.hk/download/directLinkFile/2b8ef003b4034069aed8d053311ef18d.pdf?v=202612161044&amp;nnnid=174",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-095",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6923",
+      "eventType": "面試",
+      "title": "浸信會永隆中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "浸信會永隆中學"
+      ],
+      "schoolIds": [
+        "518360000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bwlss.edu.hk/CP/pG/32/420/176",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-096",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6924",
+      "eventType": "面試",
+      "title": "裘錦秋中學﹝屯門﹞ 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "裘錦秋中學﹝屯門﹞"
+      ],
+      "schoolIds": [
+        "230928000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.jcctm.edu.hk/web/admission/",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-097",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6925",
+      "eventType": "面試",
+      "title": "路德會呂祥光中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "路德會呂祥光中學"
+      ],
+      "schoolIds": [
+        "190284000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://lck.edu.hk/attachment/upload/files/School_Admission/2027-28/%E4%B8%AD%E4%B8%80%E6%96%B0%E7%94%9F%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A52027-28.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-098",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6926",
+      "eventType": "面試",
+      "title": "順德聯誼總會譚伯羽中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "順德聯誼總會譚伯羽中學"
+      ],
+      "schoolIds": [
+        "190179000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.tpyc.edu.hk/tc/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-099",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6927",
+      "eventType": "面試",
+      "title": "香海正覺蓮社佛教梁植偉中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "香海正覺蓮社佛教梁植偉中學"
+      ],
+      "schoolIds": [
+        "190551000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.blcwc.edu.hk/wp-content/uploads/2026/10/2728ApplicationGuidelines.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-100",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6928",
+      "eventType": "面試",
+      "title": "馬錦明慈善基金馬可賓紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "馬錦明慈善基金馬可賓紀念中學"
+      ],
+      "schoolIds": [
+        "521981000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.makopan.edu.hk/download/directLinkFile/202610221147338219938-1158781833.pdf?v=202610221204&amp;nnnid=119",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-101",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6929",
+      "eventType": "面試",
+      "title": "中華傳道會李賢堯紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "中華傳道會李賢堯紀念中學"
+      ],
+      "schoolIds": [
+        "190225000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://liymss.goodschool.hk/upload/2026/11/ca0da0d0f04bb3d069ed7252646ed6f2.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-102",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6930",
+      "eventType": "面試",
+      "title": "中華基督教會全完中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "中華基督教會全完中學"
+      ],
+      "schoolIds": [
+        "113840000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chuenyuen.edu.hk/upload/2026/11/03586c68241ac664884246c8b03aeadb.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-103",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6931",
+      "eventType": "面試",
+      "title": "佛教善德英文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "佛教善德英文中學"
+      ],
+      "schoolIds": [
+        "190101000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.bstc.edu.hk/CustomPage/33/%e4%b8%ad%e4%b8%80%e6%94%b6%e7%94%9f%e7%b0%a1%e4%bb%8b2728.pdf?v=202612161044",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-104",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6932",
+      "eventType": "面試",
+      "title": "保祿六世書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "保祿六世書院"
+      ],
+      "schoolIds": [
+        "114081000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.ppaulvi.edu.hk/sites/default/files/files/notes_on_application_for_s.1_discretionary_places_for_enrolment_in_september_2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-105",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6933",
+      "eventType": "面試",
+      "title": "保良局羅傑承(一九八三)中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "保良局羅傑承(一九八三)中學"
+      ],
+      "schoolIds": [
+        "190489000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plk83.edu.hk/uploads/files/S1%20Discretionary%20Places%20Application%20Form%20for%20SY%202728.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-106",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6934",
+      "eventType": "面試",
+      "title": "東華三院伍若瑜夫人紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "東華三院伍若瑜夫人紀念中學"
+      ],
+      "schoolIds": [
+        "190136000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://twghwyyms.edu.hk/uploads/file/202611/6dc1e67948b27f758578113f7e39d64e.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-107",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6935",
+      "eventType": "面試",
+      "title": "東華三院陳兆民中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "東華三院陳兆民中學"
+      ],
+      "schoolIds": [
+        "190110000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.twghczm.edu.hk/en/node/635",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-108",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6936",
+      "eventType": "面試",
+      "title": "棉紡會中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "棉紡會中學"
+      ],
+      "schoolIds": [
+        "284939000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.csa.edu.hk/Cotton/attachment/upload/files/cotton/Application_for_Admission/Q%26A_Cn.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-109",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6937",
+      "eventType": "面試",
+      "title": "樂善堂顧超文中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "樂善堂顧超文中學"
+      ],
+      "schoolIds": [
+        "230766000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lstkcmss.edu.hk/tc/news_details.php?id=391&wid=724",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-110",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6938",
+      "eventType": "面試",
+      "title": "石籬天主教中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "石籬天主教中學"
+      ],
+      "schoolIds": [
+        "230456000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.slc.edu.hk/uploads/files/%E8%87%AA%E8%A1%8C%E6%94%B6%E7%94%9F_%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5_2027.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-111",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6939",
+      "eventType": "面試",
+      "title": "荔景天主教中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "荔景天主教中學"
+      ],
+      "schoolIds": [
+        "230863000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lkcss.edu.hk/uploads/files/SSPA_2027_leaflet_form.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-112",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6940",
+      "eventType": "面試",
+      "title": "明愛聖若瑟中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "明愛聖若瑟中學"
+      ],
+      "schoolIds": [
+        "285285000133"
+      ],
+      "districts": [
+        "葵青區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.csjss.edu.hk/it-school/php/webcms/files/upload/tinymce//0411/20272028_revised_1793607502.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-113",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-6941",
+      "eventType": "面試",
+      "title": "新生命教育協會平安福音中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "新生命教育協會平安福音中學"
+      ],
+      "schoolIds": [
+        "530352000133"
+      ],
+      "districts": [
+        "屯門區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://web.nlsipess.edu.hk/it-school/php/webcms/files/upload/tinymce//year_2026_2027/20272028_1793863481.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-114",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7051",
+      "eventType": "面試",
+      "title": "粉嶺禮賢會中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "粉嶺禮賢會中學"
+      ],
+      "schoolIds": [
+        "530034000133"
+      ],
+      "districts": [
+        "北區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.frcss.edu.hk/?page_id=3883",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-115",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7052",
+      "eventType": "面試",
+      "title": "中華基督教會馮梁結紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 27/2",
+      "schools": [
+        "中華基督教會馮梁結紀念中學"
+      ],
+      "schoolIds": [
+        "270130000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.flk.edu.hk/upload/2026/11/c773db85ba6577f71d72d1613032cf67.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-116",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7053",
+      "eventType": "面試",
+      "title": "中華聖潔會靈風中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "中華聖潔會靈風中學"
+      ],
+      "schoolIds": [
+        "524549000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lsc.edu.hk/wp-content/uploads/2026/07/2027-2028年度中一自行分配學位申請須知1.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-117",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7054",
+      "eventType": "面試",
+      "title": "恩主教書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "恩主教書院"
+      ],
+      "schoolIds": [
+        "114120000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.valtorta.edu.hk/CustomPage/83/中一自行分配學位申請須知_2027-2028.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-118",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7055",
+      "eventType": "面試",
+      "title": "救恩書院 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "救恩書院"
+      ],
+      "schoolIds": [
+        "210129000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.kyc.edu.hk/attachment/upload/pdf/s1notice.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-119",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7056",
+      "eventType": "面試",
+      "title": "迦密柏雨中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "迦密柏雨中學"
+      ],
+      "schoolIds": [
+        "230880000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cpu.edu.hk/uploads/files/2027 SSPA 中一自行分配學位申請須知.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-120",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7057",
+      "eventType": "面試",
+      "title": "迦密聖道中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "迦密聖道中學"
+      ],
+      "schoolIds": [
+        "524573000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.chw.edu.hk/zh_tw/site/view?name=%E6%96%B0%E5%AD%B8%E5%B9%B4%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-121",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7058",
+      "eventType": "面試",
+      "title": "保良局甲子何玉清中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "保良局甲子何玉清中學"
+      ],
+      "schoolIds": [
+        "270199000133"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.plk1984.edu.hk/download/Resource/PDF/2026-2027/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%B3%87%E6%96%99%20_modified.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-122",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7059",
+      "eventType": "面試",
+      "title": "基督教宣道會宣基中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 20/2",
+      "schools": [
+        "基督教宣道會宣基中學"
+      ],
+      "schoolIds": [
+        "530247000133"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.skss.edu.hk/wp-content/uploads/2026/11/Application-Notes-and-Form-for-Secondary-One-Discretionary-Places_2027-2028.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-123",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7060",
+      "eventType": "面試",
+      "title": "東華三院呂潤財紀念中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "東華三院呂潤財紀念中學"
+      ],
+      "schoolIds": [
+        "516988000233"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.lycmc.edu.hk/tc/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-124",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7061",
+      "eventType": "面試",
+      "title": "港澳信義會慕德中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 6/3",
+      "schools": [
+        "港澳信義會慕德中學"
+      ],
+      "schoolIds": [
+        "311863000133"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.qmss.edu.hk/tc/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E8%B3%87%E6%96%99",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-125",
+      "loggedAt": "2026-12-17",
+      "changeKind": "added",
+      "eventId": "ev-7062",
+      "eventType": "面試",
+      "title": "迦密主恩中學 中一自行分配學位面試（2027/28）",
+      "summary": "新增 13/3",
+      "schools": [
+        "迦密主恩中學"
+      ],
+      "schoolIds": [
+        "190560000133"
+      ],
+      "districts": [
+        "西貢區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://www.cdgfss.edu.hk/attachment/upload/files/1.7-Admissions/27-28_%E8%BF%A6%E5%AF%86%E4%B8%BB%E6%81%A9%E4%B8%AD%E5%AD%B8%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
+    },
+    {
+      "id": "cl-20261217-126",
+      "loggedAt": "2026-12-17",
+      "changeKind": "updated",
+      "eventId": "ev-2152",
+      "eventType": "入學講座",
+      "title": "港九街坊婦女會孫方中書院 入學簡介會、校園導賞暨25周年校慶嘉年華（2027/28）",
+      "summary": "更新 關鍵日、重點、備註",
+      "detail": "官網 Google 報名表截止報名改為 2026-12-17（四）；原紀錄寫 2026-12-11。\n關鍵日：2026-12-11 → 2026-12-17\n重點已更新\n備註已更新",
+      "schools": [
+        "港九街坊婦女會孫方中書院"
+      ],
+      "schoolIds": [
+        "545201000133"
+      ],
+      "districts": [
+        "大埔區"
+      ],
+      "source": "weekly-scan",
+      "sourceUrl": "https://forms.gle/VLTHw5DZJ3N5BA2Q6",
+      "prNumber": null,
+      "batchId": "weekly-2026-12-16"
     }
   ]
 }
