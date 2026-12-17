@@ -82,10 +82,13 @@ function cleanWebsiteUrl(url) {
   }
 }
 
-/** Data freshness shown beside the school count.
- * Source: data/events.json syncedAt and data/scan-state.json updatedAt,
- * both 2026-12-09. Update this when the data files are re-synced. */
-const DATA_UPDATED_LABEL = "資料更新：2026-12-09";
+/** Fallback Hong Kong day shown before data/events.json loads.
+ * After a successful load, the label uses syncedAt in Asia/Hong_Kong. */
+const DATA_UPDATED_FALLBACK = "2026-12-17";
+
+function dataUpdatedLabel(ymd) {
+  return `資料更新：${ymd || DATA_UPDATED_FALLBACK}`;
+}
 
 function ensureUrl(url) {
   if (!url) return "";
@@ -827,6 +830,8 @@ export class App {
     this.changelogError = false;
     /** Row ids left open across changelog re-renders. */
     this.changelogExpanded = new Set();
+    /** Hong Kong day of events.json syncedAt; fallback until that file loads. */
+    this.dataUpdatedYmd = DATA_UPDATED_FALLBACK;
     /** 升中-only. On shows schools=[]; off hides every empty-schools event. */
     this.showTerritoryEvents = true;
     /**
@@ -1666,6 +1671,23 @@ export class App {
     return new URL("data/events.json", window.location.href).href;
   }
 
+  /** Keep the sources note and the school-count line on the loaded syncedAt day. */
+  applyDataUpdatedDate() {
+    const ymd = this.dataUpdatedYmd;
+    const node = document.getElementById("data-updated-date");
+    if (node && ymd) {
+      node.dateTime = ymd;
+      node.textContent = ymd;
+    }
+    if (this.schools.length && this.els?.resultCount) {
+      const list = this.sortedFilteredSchools();
+      const district = this.effectiveFilterDistrict();
+      const districtNote = district === "all" ? "" : ` · ${district}`;
+      this.els.resultCount.textContent =
+        `顯示 ${list.length} / ${this.schools.length} 所中學${districtNote} · ${dataUpdatedLabel(ymd)}`;
+    }
+  }
+
   showEventsLoadError() {
     this.eventsPayload = null;
     this.els.eventsMeta.textContent = "載入失敗";
@@ -1688,6 +1710,11 @@ export class App {
         throw new Error("invalid events payload");
       }
       this.eventsPayload = payload;
+      const syncedYmd = hkCalendarDay(payload.syncedAt, true);
+      if (syncedYmd) {
+        this.dataUpdatedYmd = syncedYmd;
+        this.applyDataUpdatedDate();
+      }
       this.indexSchoolEvents();
       if (this.els.eventsTitle && payload.title) {
         this.els.eventsTitle.textContent = payload.title;
@@ -3041,7 +3068,7 @@ export class App {
     const district = this.effectiveFilterDistrict();
     const districtNote = district === "all" ? "" : ` · ${district}`;
     this.els.resultCount.textContent =
-      `顯示 ${list.length} / ${this.schools.length} 所中學${districtNote} · ${DATA_UPDATED_LABEL}`;
+      `顯示 ${list.length} / ${this.schools.length} 所中學${districtNote} · ${dataUpdatedLabel(this.dataUpdatedYmd)}`;
     this.updateListFilterSummary();
     const isEmpty = list.length === 0;
     if (this.els.listEmpty) {
